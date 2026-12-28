@@ -12,6 +12,16 @@
                   "text": "Negative particle governing yblt; Tropper translates “you have not brought,” and Tania independently retained l(II)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“I have not brought the freedmen”: the contrast with lines 6–8 favours the negative, Cunchillos 1989 (TO II), p. 304."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
             }
           ],
           "gloss": "no, not",
@@ -86,7 +96,7 @@
         {
           "signSpan": "l ",
           "surface": "l",
-          "tokenId": 214521
+          "tokenId": 351179
         }
       ]
     },
@@ -130,6 +140,16 @@
                 }
               ],
               "created": "2026-12-22T10:50:37.445483+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "First person: Cunchillos 1989 (TO II), p. 304."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
             }
           ],
           "gloss": "to carry, bring",
@@ -189,7 +209,7 @@
         {
           "signSpan": "yblt . ",
           "surface": "yblt",
-          "tokenId": 214522
+          "tokenId": 351180
         }
       ]
     },
@@ -231,6 +251,16 @@
                 }
               ],
               "created": "2026-12-22T10:50:37.445483+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Freedmen”, perhaps freed slaves: Cunchillos 1989 (TO II), pp. 304–305."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
             }
           ],
           "gloss": "emancipated, freed",
@@ -266,7 +296,7 @@
         {
           "signSpan": "ḫbṯm",
           "surface": "ḫbṯm",
-          "tokenId": 214523
+          "tokenId": 351181
         }
       ]
     },
@@ -289,7 +319,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00827"
+              "id": "ULR-00827",
+              "sense": "ULR-00827-2"
             }
           ],
           "parallels": [],
@@ -317,7 +348,7 @@
         {
           "signSpan": "ap ",
           "surface": "ap",
-          "tokenId": 214524
+          "tokenId": 351182
         }
       ]
     },
@@ -368,7 +399,7 @@
         {
           "signSpan": "ksphm",
           "surface": "ksphm",
-          "tokenId": 214525
+          "tokenId": 351183
         }
       ]
     },
@@ -384,6 +415,16 @@
                   "text": "Tropper construes the repeated negative with the 2ms verb."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“And I have not brought their silver either”: Cunchillos 1989 (TO II), pp. 304–305."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
             }
           ],
           "gloss": "no, not",
@@ -458,7 +499,7 @@
         {
           "signSpan": "l ",
           "surface": "l",
-          "tokenId": 214526
+          "tokenId": 351184
         }
       ]
     },
@@ -561,7 +602,7 @@
         {
           "signSpan": "yblt",
           "surface": "yblt",
-          "tokenId": 214527
+          "tokenId": 351185
         }
       ]
     },
@@ -603,7 +644,7 @@
         {
           "signSpan": "w ",
           "surface": "w",
-          "tokenId": 214528
+          "tokenId": 351186
         }
       ]
     },
@@ -654,7 +695,7 @@
         {
           "signSpan": "ht . ",
           "surface": "ht",
-          "tokenId": 214529
+          "tokenId": 351187
         }
       ]
     },
@@ -677,11 +718,38 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00149"
+              "id": "ULR-00149",
+              "sense": "ULR-00149-2"
             }
           ],
           "parallels": [],
           "pos": "vb G pass. ptcpl. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "l(ʔ&uk/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The agent with the king”: a noun, since the verb would have no passive participle, Cunchillos 1989 (TO II), pp. 305–306."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
+            }
+          ],
+          "gloss": "agent, envoy",
+          "id": "bbcb147e-308e-4cd2-82c9-bc9396eb1df7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -705,7 +773,7 @@
         {
           "signSpan": "luk ",
           "surface": "luk",
-          "tokenId": 214530
+          "tokenId": 351188
         }
       ]
     },
@@ -728,7 +796,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -756,7 +825,7 @@
         {
           "signSpan": "ʿm ",
           "surface": "ˤm",
-          "tokenId": 214531
+          "tokenId": 351189
         }
       ]
     },
@@ -785,6 +854,33 @@
           "parallels": [],
           "pos": "n. f. sg. abs. gen.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "mlk(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“With the king”: Cunchillos 1989 (TO II), p. 306, because there is little room for more letters; “queen” (mlkt) is not excluded."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
+            }
+          ],
+          "gloss": "king",
+          "id": "4076b321-0b27-4345-8623-5f1f5f2703c8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05771"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "reading": "mlk",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "62ee0651-b042-5daa-b026-f887e157c24b",
@@ -807,7 +903,7 @@
         {
           "signSpan": "ml[akt]",
           "surface": "mlakt",
-          "tokenId": 214532
+          "tokenId": 351190
         }
       ]
     },
@@ -858,7 +954,7 @@
         {
           "signSpan": "pġsdb . ",
           "surface": "pġsdb",
-          "tokenId": 214533
+          "tokenId": 351191
         }
       ]
     },
@@ -874,6 +970,16 @@
                   "text": "DULAT and Tropper read “the ivory commercial agent.”"
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The ivory merchant”: Cunchillos 1989 (TO II), p. 306."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
             }
           ],
           "gloss": "commercial agent",
@@ -909,7 +1015,7 @@
         {
           "signSpan": "šml ",
           "surface": "šml",
-          "tokenId": 214534
+          "tokenId": 351192
         }
       ]
     },
@@ -961,7 +1067,7 @@
         {
           "signSpan": "šn",
           "surface": "šn",
-          "tokenId": 214535
+          "tokenId": 351193
         }
       ]
     },
@@ -1003,7 +1109,7 @@
         {
           "signSpan": "w ",
           "surface": "w",
-          "tokenId": 214536
+          "tokenId": 351194
         }
       ]
     },
@@ -1059,7 +1165,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. abs.",
+          "pos": "vb G inf. abs. case?",
           "writingSystem": "alphabetic"
         },
         {
@@ -1072,6 +1178,16 @@
                   "text": "Tropper reads a finite 3ms “and he went”."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“And he leaves”, of the ivory merchant: Cunchillos 1989 (TO II), pp. 306–307."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
             }
           ],
           "gloss": "to go, depart",
@@ -1148,7 +1264,7 @@
         {
           "signSpan": "tbʿ ",
           "surface": "tbˤ",
-          "tokenId": 214537
+          "tokenId": 351195
         }
       ]
     },
@@ -1199,7 +1315,7 @@
         {
           "signSpan": "ank . ",
           "surface": "ank",
-          "tokenId": 214538
+          "tokenId": 351196
         }
       ]
     },
@@ -1241,7 +1357,7 @@
         {
           "signSpan": "[[ʿx]]",
           "surface": "ˤx",
-          "tokenId": 214539
+          "tokenId": 351197
         }
       ]
     },
@@ -1264,7 +1380,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -1292,7 +1409,7 @@
         {
           "signSpan": "ʿm ",
           "surface": "ˤm",
-          "tokenId": 214540
+          "tokenId": 351198
         }
       ]
     },
@@ -1334,7 +1451,7 @@
         {
           "signSpan": "mlakth ",
           "surface": "mlakth",
-          "tokenId": 214541
+          "tokenId": 351199
         }
       ]
     },
@@ -1350,6 +1467,16 @@
                   "text": "Notarius analyses “I was his auditor in his embassy.”"
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“I am his auditor”, the one who hears complaints: Cunchillos 1989 (TO II), p. 307."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
             }
           ],
           "gloss": "his auditor",
@@ -1396,7 +1523,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00395"
+              "id": "ULR-00395",
+              "sense": "ULR-00395-1"
             }
           ],
           "parallels": [],
@@ -1424,7 +1552,7 @@
         {
           "signSpan": "šmʿh",
           "surface": "šmˤh",
-          "tokenId": 214542
+          "tokenId": 351200
         }
       ]
     },
@@ -1466,7 +1594,7 @@
         {
           "signSpan": "w ",
           "surface": "w",
-          "tokenId": 214543
+          "tokenId": 351201
         }
       ]
     },
@@ -1517,7 +1645,7 @@
         {
           "signSpan": "bʿly ",
           "surface": "bˤly",
-          "tokenId": 214544
+          "tokenId": 351202
         }
       ]
     },
@@ -1568,7 +1696,7 @@
         {
           "signSpan": "skn . ",
           "surface": "skn",
-          "tokenId": 214545
+          "tokenId": 351203
         }
       ]
     },
@@ -1623,6 +1751,32 @@
           "parallels": [],
           "pos": "vb G prefc. juss. 3 m. sg.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!y!(ydˤ(I)[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“So my lord the prefect will know his complaint”: Cunchillos 1989 (TO II), pp. 307–308."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
+            }
+          ],
+          "gloss": "to know",
+          "id": "2ac3127f-923c-41b8-8284-3e8b9a202250",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00334"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 m. sg.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "be7aa8e6-e943-590a-9654-536797c90a56",
@@ -1645,7 +1799,7 @@
         {
           "signSpan": "ydʿ . ",
           "surface": "ydˤ",
-          "tokenId": 214546
+          "tokenId": 351204
         }
       ]
     },
@@ -1661,6 +1815,16 @@
                   "text": "DULAT and Tropper read the noun “matter.”"
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“His complaint”, or perhaps “his information”: Cunchillos 1989 (TO II), p. 308."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
             }
           ],
           "gloss": "his matter",
@@ -1668,7 +1832,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-02978"
+              "id": "ULR-02978",
+              "sense": "ULR-02978-4"
             }
           ],
           "parallels": [],
@@ -1696,7 +1861,7 @@
         {
           "signSpan": "rgmh",
           "surface": "rgmh",
-          "tokenId": 214547
+          "tokenId": 351205
         }
       ]
     },
@@ -1738,7 +1903,7 @@
         {
           "signSpan": "w ",
           "surface": "w",
-          "tokenId": 214548
+          "tokenId": 351206
         }
       ]
     },
@@ -1780,7 +1945,7 @@
         {
           "signSpan": "ht ",
           "surface": "ht",
-          "tokenId": 214549
+          "tokenId": 351207
         }
       ]
     },
@@ -1803,7 +1968,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00618"
+              "id": "ULR-00618",
+              "sense": "ULR-00618-1"
             }
           ],
           "parallels": [],
@@ -1833,6 +1999,34 @@
           "parallels": [],
           "pos": "PN m. sg. abs. nom.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!!ṯb[/+y",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“My return”: Cunchillos 1989 (TO II), p. 308, with the reading ṯby."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
+            }
+          ],
+          "gloss": "to return",
+          "id": "6480ba45-272b-4afe-90ea-46ded5f22329",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00571",
+              "sense": "ULR-00571-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G inf. cstr. nom. + 1 c. sg. suff.",
+          "reading": "ṯby",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "b6ea726c-7ffb-5859-815e-93d38ac77d07",
@@ -1855,7 +2049,7 @@
         {
           "signSpan": "aby ",
           "surface": "aby",
-          "tokenId": 214550
+          "tokenId": 351208
         }
       ]
     },
@@ -1871,6 +2065,16 @@
                   "text": "DULAT identifies ṯṯ as the numeral “six,” including in composites."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Cunchillos 1989 (TO II), p. 308 divides the signs otherwise, ʿmt lḥ, “in accordance with the letter”, but calls this a guess."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
             }
           ],
           "gloss": "six",
@@ -1882,7 +2086,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num. c.",
+          "pos": "num. card. m. sg. state? case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1906,7 +2110,7 @@
         {
           "signSpan": "ṯṯ ",
           "surface": "ṯṯ",
-          "tokenId": 214551
+          "tokenId": 351209
         }
       ]
     },
@@ -1933,7 +2137,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg.",
+          "pos": "n. m. sg. state? case?",
           "writingSystem": "alphabetic"
         },
         {
@@ -1949,7 +2153,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg.",
+          "pos": "n. m. sg. state? case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1973,7 +2177,7 @@
         {
           "signSpan": "tl[       ]       ",
           "surface": "tl",
-          "tokenId": 214552
+          "tokenId": 351210
         }
       ]
     },
@@ -1991,7 +2195,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg.",
+          "pos": "n. m. sg. state? case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2015,7 +2219,7 @@
         {
           "signSpan": "ḥ[                            ]                            ",
           "surface": "ḥ",
-          "tokenId": 214553
+          "tokenId": 351211
         }
       ]
     },
@@ -2057,7 +2261,7 @@
         {
           "signSpan": "lsx[                         ]                         ",
           "surface": "lsx",
-          "tokenId": 214554
+          "tokenId": 351212
         }
       ]
     },
@@ -2108,7 +2312,7 @@
         {
           "signSpan": "lḥt[x]ġ[                   ]                   ",
           "surface": "lḥtxġ",
-          "tokenId": 214555
+          "tokenId": 351213
         }
       ]
     },
@@ -2183,7 +2387,7 @@
         {
           "signSpan": "ky . ",
           "surface": "ky",
-          "tokenId": 214556
+          "tokenId": 351214
         }
       ]
     },
@@ -2234,7 +2438,7 @@
         {
           "signSpan": "mi[                   ]                   ",
           "surface": "mi",
-          "tokenId": 214557
+          "tokenId": 351215
         }
       ]
     },
@@ -2276,7 +2480,7 @@
         {
           "signSpan": "w ",
           "surface": "w",
-          "tokenId": 214558
+          "tokenId": 351216
         }
       ]
     },
@@ -2303,7 +2507,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg.",
+          "pos": "n. m. sg. state? case?",
           "writingSystem": "alphabetic"
         },
         {
@@ -2327,7 +2531,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg.",
+          "pos": "n. m. sg. state? case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2351,7 +2555,7 @@
         {
           "signSpan": "pr[                      ]                      ",
           "surface": "pr",
-          "tokenId": 214559
+          "tokenId": 351217
         }
       ]
     },
@@ -2378,7 +2582,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Gt prefc. 3 m. du.",
+          "pos": "vb Gt prefc. prefix? 3 m. du.",
           "writingSystem": "alphabetic"
         },
         {
@@ -2402,7 +2606,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Gt prefc. 3 m. pl.",
+          "pos": "vb Gt prefc. prefix? 3 m. pl.",
           "writingSystem": "alphabetic"
         },
         {
@@ -2426,7 +2630,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Gt prefc. 2 m. sg.",
+          "pos": "vb Gt prefc. prefix? 2 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2450,7 +2654,7 @@
         {
           "signSpan": "tštil ",
           "surface": "tštil",
-          "tokenId": 214560
+          "tokenId": 351218
         }
       ]
     },
@@ -2492,7 +2696,7 @@
         {
           "signSpan": "[                      ]                      ",
           "surface": "",
-          "tokenId": 214561
+          "tokenId": 351219
         }
       ]
     },
@@ -2515,7 +2719,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -2543,7 +2748,7 @@
         {
           "signSpan": "ʿmn . ",
           "surface": "ˤmn",
-          "tokenId": 214562
+          "tokenId": 351220
         }
       ]
     },
@@ -2594,7 +2799,7 @@
         {
           "signSpan": "bnš ",
           "surface": "bnš",
-          "tokenId": 214563
+          "tokenId": 351221
         }
       ]
     },
@@ -2636,14 +2841,14 @@
         {
           "signSpan": "xx[         ]         ",
           "surface": "xx",
-          "tokenId": 214564
+          "tokenId": 351222
         }
       ]
     }
   ],
   "corpus": {
-    "sha256": "49e7a076e87fe365ae2b372f7202ec77b00b31325fac775776d7fd2e8cff806d",
-    "tfVersion": "0.4.0",
+    "sha256": "469eadce2f4a069647eefc23f00b2107c0114c99f78861db3ddd779b868394a1",
+    "tfVersion": "0.5.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
   "schemaVersion": 4,

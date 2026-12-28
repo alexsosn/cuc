@@ -38,7 +38,7 @@
         {
           "signSpan": "l . ",
           "surface": "l",
-          "tokenId": 214803
+          "tokenId": 351460
         }
       ]
     },
@@ -90,7 +90,7 @@
         {
           "signSpan": "mlkt",
           "surface": "mlkt",
-          "tokenId": 214804
+          "tokenId": 351461
         }
       ]
     },
@@ -141,7 +141,7 @@
         {
           "signSpan": "adty . ",
           "surface": "adty",
-          "tokenId": 214805
+          "tokenId": 351462
         }
       ]
     },
@@ -193,7 +193,7 @@
         {
           "signSpan": "rgm",
           "surface": "rgm",
-          "tokenId": 214806
+          "tokenId": 351463
         }
       ]
     },
@@ -245,7 +245,7 @@
         {
           "signSpan": "tḥm . ",
           "surface": "tḥm",
-          "tokenId": 214807
+          "tokenId": 351464
         }
       ]
     },
@@ -296,7 +296,7 @@
         {
           "signSpan": "illḏr",
           "surface": "illḏr",
-          "tokenId": 214808
+          "tokenId": 351465
         }
       ]
     },
@@ -338,7 +338,7 @@
         {
           "signSpan": "ʿbdk",
           "surface": "ˤbdk",
-          "tokenId": 214809
+          "tokenId": 351466
         }
       ]
     },
@@ -389,7 +389,7 @@
         {
           "signSpan": "l . ",
           "surface": "l",
-          "tokenId": 214810
+          "tokenId": 351467
         }
       ]
     },
@@ -403,11 +403,12 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-02813"
+              "id": "ULR-02813",
+              "sense": "ULR-02813-1"
             }
           ],
           "parallels": [],
-          "pos": "n. f.",
+          "pos": "n. f. du. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -431,7 +432,7 @@
         {
           "signSpan": "pʿn ",
           "surface": "pˤn",
-          "tokenId": 214811
+          "tokenId": 351468
         }
       ]
     },
@@ -473,7 +474,7 @@
         {
           "signSpan": "[  ] ",
           "surface": "",
-          "tokenId": 214812
+          "tokenId": 351469
         }
       ]
     },
@@ -515,7 +516,7 @@
         {
           "signSpan": " ",
           "surface": "",
-          "tokenId": 214813
+          "tokenId": 351470
         }
       ]
     },
@@ -557,7 +558,7 @@
         {
           "signSpan": "a[d]ty",
           "surface": "adty",
-          "tokenId": 214814
+          "tokenId": 351471
         }
       ]
     },
@@ -608,7 +609,7 @@
         {
           "signSpan": "šbʿd   ",
           "surface": "šbˤd",
-          "tokenId": 214815
+          "tokenId": 351472
         }
       ]
     },
@@ -650,7 +651,7 @@
         {
           "signSpan": "w . ",
           "surface": "w",
-          "tokenId": 214816
+          "tokenId": 351473
         }
       ]
     },
@@ -701,7 +702,7 @@
         {
           "signSpan": "šb[ʿd]",
           "surface": "šbˤd",
-          "tokenId": 214817
+          "tokenId": 351474
         }
       ]
     },
@@ -752,7 +753,7 @@
         {
           "signSpan": "mrḥqt[m ]  ",
           "surface": "mrḥqtm",
-          "tokenId": 214818
+          "tokenId": 351475
         }
       ]
     },
@@ -804,7 +805,7 @@
         {
           "signSpan": "ql[t]",
           "surface": "qlt",
-          "tokenId": 214819
+          "tokenId": 351476
         }
       ]
     },
@@ -855,7 +856,7 @@
         {
           "signSpan": "h[ln]y [ ] ",
           "surface": "hlny",
-          "tokenId": 214820
+          "tokenId": 351477
         }
       ]
     },
@@ -878,7 +879,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -906,7 +908,7 @@
         {
           "signSpan": "[ʿm]ny",
           "surface": "ˤmny",
-          "tokenId": 214821
+          "tokenId": 351478
         }
       ]
     },
@@ -957,7 +959,7 @@
         {
           "signSpan": "[kll  ] ",
           "surface": "kll",
-          "tokenId": 214822
+          "tokenId": 351479
         }
       ]
     },
@@ -980,7 +982,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00391"
+              "id": "ULR-00391",
+              "sense": "ULR-00391-1"
             }
           ],
           "parallels": [],
@@ -1008,7 +1011,7 @@
         {
           "signSpan": "[šlm]",
           "surface": "šlm",
-          "tokenId": 214823
+          "tokenId": 351480
         }
       ]
     },
@@ -1059,7 +1062,7 @@
         {
           "signSpan": "ṯm[ny  ] ",
           "surface": "ṯmny",
-          "tokenId": 214824
+          "tokenId": 351481
         }
       ]
     },
@@ -1073,7 +1076,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -1101,7 +1105,7 @@
         {
           "signSpan": "[ʿm ]  ",
           "surface": "ˤm",
-          "tokenId": 214825
+          "tokenId": 351482
         }
       ]
     },
@@ -1152,7 +1156,7 @@
         {
           "signSpan": "a[dty]",
           "surface": "adty",
-          "tokenId": 214826
+          "tokenId": 351483
         }
       ]
     },
@@ -1204,7 +1208,7 @@
         {
           "signSpan": "mnm [ ] ",
           "surface": "mnm",
-          "tokenId": 214827
+          "tokenId": 351484
         }
       ]
     },
@@ -1212,13 +1216,25 @@
       "alternatives": [
         {
           "analysis": "šlm[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A wish, “may everything be well there with my lady”: Cunchillos 1989 (TO II), p. 314."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
+            }
+          ],
           "gloss": "to be well",
           "id": "ba5a4167-f591-5d9a-b979-84752e71593d",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00391"
+              "id": "ULR-00391",
+              "sense": "ULR-00391-1"
             }
           ],
           "parallels": [],
@@ -1246,7 +1262,7 @@
         {
           "signSpan": "[šlm]",
           "surface": "šlm",
-          "tokenId": 214828
+          "tokenId": 351485
         }
       ]
     },
@@ -1269,7 +1285,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-02978"
+              "id": "ULR-02978",
+              "sense": "ULR-02978-2"
             }
           ],
           "parallels": [],
@@ -1297,7 +1314,7 @@
         {
           "signSpan": "rgm [ ] ",
           "surface": "rgm",
-          "tokenId": 214829
+          "tokenId": 351486
         }
       ]
     },
@@ -1320,7 +1337,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00571"
+              "id": "ULR-00571",
+              "sense": "ULR-00571-7"
             }
           ],
           "parallels": [],
@@ -1348,7 +1366,7 @@
         {
           "signSpan": "[ṯṯb  ] ",
           "surface": "ṯṯb",
-          "tokenId": 214830
+          "tokenId": 351487
         }
       ]
     },
@@ -1390,14 +1408,14 @@
         {
           "signSpan": "[ly]",
           "surface": "ly",
-          "tokenId": 214831
+          "tokenId": 351488
         }
       ]
     }
   ],
   "corpus": {
-    "sha256": "4905ecd14cadbc4ff66f7bbe52a17870e2306ac3ea3c3ea8f8d75ab714ddef9a",
-    "tfVersion": "0.4.0",
+    "sha256": "7b9aa2ccc0c97308b98ec1bff3c74f39084ff434bcf0a896eb320d9a64997802",
+    "tfVersion": "0.5.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
   "schemaVersion": 4,

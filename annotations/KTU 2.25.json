@@ -38,7 +38,7 @@
         {
           "signSpan": "[xxx]kn[              ]              ",
           "surface": "xxxkn",
-          "tokenId": 214832
+          "tokenId": 351489
         }
       ]
     },
@@ -65,7 +65,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. sg. cstr. + 1 c. sg. suff.",
+          "pos": "n. f. sg. cstr. case? + 1 c. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -89,7 +89,7 @@
         {
           "signSpan": "adty . ",
           "surface": "adty",
-          "tokenId": 214833
+          "tokenId": 351490
         }
       ]
     },
@@ -131,7 +131,7 @@
         {
           "signSpan": "x[                 ]                 ",
           "surface": "x",
-          "tokenId": 214834
+          "tokenId": 351491
         }
       ]
     },
@@ -183,7 +183,7 @@
         {
           "signSpan": "lb . ",
           "surface": "lb",
-          "tokenId": 214835
+          "tokenId": 351492
         }
       ]
     },
@@ -234,7 +234,7 @@
         {
           "signSpan": "ʿbd[k  ] ",
           "surface": "ˤbdk",
-          "tokenId": 214836
+          "tokenId": 351493
         }
       ]
     },
@@ -276,7 +276,7 @@
         {
           "signSpan": "[al]",
           "surface": "al",
-          "tokenId": 214837
+          "tokenId": 351494
         }
       ]
     },
@@ -318,7 +318,7 @@
         {
           "signSpan": "[         ]         ",
           "surface": "",
-          "tokenId": 214838
+          "tokenId": 351495
         }
       ]
     },
@@ -369,7 +369,7 @@
         {
           "signSpan": "htm . ",
           "surface": "htm",
-          "tokenId": 214839
+          "tokenId": 351496
         }
       ]
     },
@@ -385,6 +385,29 @@
                   "text": "DULAT directly cites htm ỉph [ảdty]; Tropper §§73.233 and 75.31 parses G prefix conjugation 1cs, “now I shall see.”"
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“I see” or “I want to see”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "662"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 662"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:34:13+00:00"
             }
           ],
           "gloss": "to see, visit",
@@ -396,7 +419,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg.",
+          "pos": "vb G prefc. long/vol. 1 c. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -420,7 +443,7 @@
         {
           "signSpan": "iph . ",
           "surface": "iph",
-          "tokenId": 214840
+          "tokenId": 351497
         }
       ]
     },
@@ -462,7 +485,7 @@
         {
           "signSpan": "[adty  ] ",
           "surface": "adty",
-          "tokenId": 214841
+          "tokenId": 351498
         }
       ]
     },
@@ -504,7 +527,7 @@
         {
           "signSpan": "[w]",
           "surface": "w",
-          "tokenId": 214842
+          "tokenId": 351499
         }
       ]
     },
@@ -546,7 +569,7 @@
         {
           "signSpan": "[     ]     ",
           "surface": "",
-          "tokenId": 214843
+          "tokenId": 351500
         }
       ]
     },
@@ -562,6 +585,29 @@
                   "text": "“My lady” is the most immediate feminine subject; Tropper §74.422 nevertheless notes person ambiguity in the bare form."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The words before this verb are lost, so the form cannot be decided; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "592"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 592"
+                },
+                {
+                  "kind": "text",
+                  "text": " takes it as long."
+                }
+              ],
+              "created": "2026-12-23T01:34:13+00:00"
             }
           ],
           "gloss": "to mock, make fun",
@@ -573,7 +619,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Š prefc. 3 f. sg.",
+          "pos": "vb Š prefc. prefix? 3 f. sg.",
           "writingSystem": "alphabetic"
         },
         {
@@ -597,7 +643,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Š prefc. 2 f. sg.",
+          "pos": "vb Š prefc. prefix? 2 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -621,7 +667,7 @@
         {
           "signSpan": "tšṣḥq . ",
           "surface": "tšṣḥq",
-          "tokenId": 214844
+          "tokenId": 351501
         }
       ]
     },
@@ -673,7 +719,7 @@
         {
           "signSpan": "hn . ",
           "surface": "hn",
-          "tokenId": 214845
+          "tokenId": 351502
         }
       ]
     },
@@ -725,7 +771,7 @@
         {
           "signSpan": "aṯ[t  ] ",
           "surface": "aṯt",
-          "tokenId": 214846
+          "tokenId": 351503
         }
       ]
     },
@@ -767,7 +813,7 @@
         {
           "signSpan": "[l  ] ",
           "surface": "l",
-          "tokenId": 214847
+          "tokenId": 351504
         }
       ]
     },
@@ -818,7 +864,7 @@
         {
           "signSpan": "[ʿbd]",
           "surface": "ˤbd",
-          "tokenId": 214848
+          "tokenId": 351505
         }
       ]
     },
@@ -845,7 +891,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num. f.",
+          "pos": "num. card. f. sg. abs. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -869,7 +915,7 @@
         {
           "signSpan": "šbʿt . ",
           "surface": "šbˤt",
-          "tokenId": 214849
+          "tokenId": 351506
         }
       ]
     },
@@ -911,7 +957,7 @@
         {
           "signSpan": "w . ",
           "surface": "w",
-          "tokenId": 214850
+          "tokenId": 351507
         }
       ]
     },
@@ -938,7 +984,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs.",
+          "pos": "n. m. sg. abs. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -962,7 +1008,7 @@
         {
           "signSpan": "nṣp . ",
           "surface": "nṣp",
-          "tokenId": 214851
+          "tokenId": 351508
         }
       ]
     },
@@ -1013,7 +1059,7 @@
         {
           "signSpan": "k[sp]",
           "surface": "ksp",
-          "tokenId": 214852
+          "tokenId": 351509
         }
       ]
     },
@@ -1040,7 +1086,7 @@
             }
           ],
           "parallels": [],
-          "pos": "PN m. sg.",
+          "pos": "PN m. sg. abs. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1064,7 +1110,7 @@
         {
           "signSpan": "ḫtm . ",
           "surface": "ḫtm",
-          "tokenId": 214853
+          "tokenId": 351510
         }
       ]
     },
@@ -1091,7 +1137,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg.",
+          "pos": "n. m. sg. state? case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1115,7 +1161,7 @@
         {
           "signSpan": "rb[ ] ",
           "surface": "rb",
-          "tokenId": 214854
+          "tokenId": 351511
         }
       ]
     },
@@ -1157,7 +1203,7 @@
         {
           "signSpan": "[xxx ] ",
           "surface": "xxx",
-          "tokenId": 214855
+          "tokenId": 351512
         }
       ]
     },
@@ -1175,7 +1221,7 @@
             }
           ],
           "parallels": [],
-          "pos": "adj. m. sg.",
+          "pos": "adj. m. sg. state? case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1199,7 +1245,7 @@
         {
           "signSpan": "[aḥd]",
           "surface": "aḥd",
-          "tokenId": 214856
+          "tokenId": 351513
         }
       ]
     },
@@ -1242,7 +1288,7 @@
         {
           "signSpan": "mġt . ",
           "surface": "mġt",
-          "tokenId": 214857
+          "tokenId": 351514
         }
       ]
     },
@@ -1284,7 +1330,7 @@
         {
           "signSpan": "x[xxxt  ] ",
           "surface": "xxxxt",
-          "tokenId": 214858
+          "tokenId": 351515
         }
       ]
     },
@@ -1326,7 +1372,7 @@
         {
           "signSpan": "[b]",
           "surface": "b",
-          "tokenId": 214859
+          "tokenId": 351516
         }
       ]
     },
@@ -1368,7 +1414,7 @@
         {
           "signSpan": "[                  ]                  ",
           "surface": "",
-          "tokenId": 214860
+          "tokenId": 351517
         }
       ]
     },
@@ -1419,14 +1465,14 @@
         {
           "signSpan": "[ġyt]",
           "surface": "ġyt",
-          "tokenId": 214861
+          "tokenId": 351518
         }
       ]
     }
   ],
   "corpus": {
-    "sha256": "7fa714e8e22e676268be9a2b370b02fe38d26fa5a03397373f0d716c35789e16",
-    "tfVersion": "0.4.0",
+    "sha256": "d50bfa38ada5f4c4c03c82d02602c42a917b81188b4b009c099eabfbbfc15ca4",
+    "tfVersion": "0.5.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
   "schemaVersion": 4,

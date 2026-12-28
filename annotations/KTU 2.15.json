@@ -19,7 +19,7 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "unresolved": "unidentified"
+              "id": "ULR-jagfjb"
             }
           ],
           "parallels": [],
@@ -47,7 +47,7 @@
         {
           "signSpan": "gnryn",
           "surface": "gnryn",
-          "tokenId": 214449
+          "tokenId": 351107
         }
       ]
     },
@@ -98,7 +98,7 @@
         {
           "signSpan": "l ",
           "surface": "l",
-          "tokenId": 214450
+          "tokenId": 351108
         }
       ]
     },
@@ -149,7 +149,7 @@
         {
           "signSpan": "mlkytn",
           "surface": "mlkytn",
-          "tokenId": 214451
+          "tokenId": 351109
         }
       ]
     },
@@ -200,7 +200,7 @@
         {
           "signSpan": "ḥnny ",
           "surface": "ḥnny",
-          "tokenId": 214452
+          "tokenId": 351110
         }
       ]
     },
@@ -260,7 +260,7 @@
         {
           "signSpan": "l ",
           "surface": "l",
-          "tokenId": 214453
+          "tokenId": 351111
         }
       ]
     },
@@ -283,11 +283,12 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-02726"
+              "id": "ULR-02726",
+              "sense": "ULR-02726-2"
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. tant.",
+          "pos": "n. m. pl. tant. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -311,7 +312,7 @@
         {
           "signSpan": "pn ",
           "surface": "pn",
-          "tokenId": 214454
+          "tokenId": 351112
         }
       ]
     },
@@ -362,7 +363,7 @@
         {
           "signSpan": "mlk",
           "surface": "mlk",
-          "tokenId": 214455
+          "tokenId": 351113
         }
       ]
     },
@@ -413,7 +414,7 @@
         {
           "signSpan": "šink ",
           "surface": "šink",
-          "tokenId": 214456
+          "tokenId": 351114
         }
       ]
     },
@@ -438,6 +439,29 @@
                 }
               ],
               "internal": true
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“I will give” or “I want to give”; Pardee: “I will provide”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-iii",
+                    "page": "108"
+                  },
+                  "source": "tcs",
+                  "text": "COS III, p. 108"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:34:13+00:00"
             }
           ],
           "gloss": "to give, hand over, grant, bestow",
@@ -445,11 +469,12 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00349"
+              "id": "ULR-00349",
+              "sense": "ULR-00349-1"
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg.",
+          "pos": "vb G prefc. long/vol. 1 c. sg.",
           "writingSystem": "alphabetic"
         },
         {
@@ -469,7 +494,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00349"
+              "id": "ULR-00349",
+              "sense": "ULR-00349-1"
             }
           ],
           "parallels": [],
@@ -497,7 +523,7 @@
         {
           "signSpan": "itn ",
           "surface": "itn",
-          "tokenId": 214457
+          "tokenId": 351115
         }
       ]
     },
@@ -572,7 +598,7 @@
         {
           "signSpan": "rʿy ",
           "surface": "rˤy",
-          "tokenId": 214458
+          "tokenId": 351116
         }
       ]
     },
@@ -649,7 +675,7 @@
         {
           "signSpan": "šṣa ",
           "surface": "šṣa",
-          "tokenId": 214459
+          "tokenId": 351117
         }
       ]
     },
@@ -709,7 +735,7 @@
         {
           "signSpan": "idn ",
           "surface": "idn",
-          "tokenId": 214460
+          "tokenId": 351118
         }
       ]
     },
@@ -760,7 +786,7 @@
         {
           "signSpan": "ly",
           "surface": "ly",
-          "tokenId": 214461
+          "tokenId": 351119
         }
       ]
     },
@@ -811,7 +837,7 @@
         {
           "signSpan": "l ",
           "surface": "l",
-          "tokenId": 214462
+          "tokenId": 351120
         }
       ]
     },
@@ -933,7 +959,7 @@
         {
           "signSpan": "šm[[i]]n  ",
           "surface": "šmin",
-          "tokenId": 214463
+          "tokenId": 351121
         }
       ]
     },
@@ -1042,12 +1068,12 @@
         {
           "signSpan": "iṯr ",
           "surface": "iṯr",
-          "tokenId": 214464
+          "tokenId": 351122
         },
         {
           "signSpan": "hw ",
           "surface": "hw",
-          "tokenId": 214465
+          "tokenId": 351123
         }
       ]
     },
@@ -1098,7 +1124,7 @@
         {
           "signSpan": "p ",
           "surface": "p",
-          "tokenId": 214466
+          "tokenId": 351124
         }
       ]
     },
@@ -1114,6 +1140,29 @@
                   "text": "Primary DULAT reading: “then I, GNRYN, shall requisition it”; Tania's -n encoding is retained as an enclitic rather than an object suffix."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“So that I may seize him”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-iii",
+                    "page": "108"
+                  },
+                  "source": "tcs",
+                  "text": "COS III, p. 108"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:34:13+00:00"
             }
           ],
           "gloss": "to requisition, take",
@@ -1126,7 +1175,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg. + encl. -n",
+          "pos": "vb G prefc. long/vol. 1 c. sg. + encl. -n",
           "writingSystem": "alphabetic"
         },
         {
@@ -1146,11 +1195,11 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "unresolved": "unidentified"
+              "id": "ULR-n41bd3"
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg. + encl. -n",
+          "pos": "vb G prefc. long/vol. 1 c. sg. + encl. -n",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1174,7 +1223,7 @@
         {
           "signSpan": "iḫdn ",
           "surface": "iḫdn",
-          "tokenId": 214467
+          "tokenId": 351125
         }
       ]
     },
@@ -1197,7 +1246,7 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "unresolved": "unidentified"
+              "id": "ULR-jagfjb"
             }
           ],
           "parallels": [],
@@ -1225,7 +1274,7 @@
         {
           "signSpan": "gnryn",
           "surface": "gnryn",
-          "tokenId": 214468
+          "tokenId": 351126
         }
       ]
     },
@@ -1248,7 +1297,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-01621"
+              "id": "ULR-01621",
+              "sense": "ULR-01621-1"
             }
           ],
           "parallels": [],
@@ -1276,7 +1326,7 @@
         {
           "signSpan": "im ",
           "surface": "im",
-          "tokenId": 214469
+          "tokenId": 351127
         }
       ]
     },
@@ -1327,7 +1377,7 @@
         {
           "signSpan": "mlkytn ",
           "surface": "mlkytn",
-          "tokenId": 214470
+          "tokenId": 351128
         }
       ]
     },
@@ -1343,6 +1393,29 @@
                   "text": "DULAT and Tropper read “if Mlkytn says.”"
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A condition, “if Milkiyatanu says”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "786"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 786"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:34:13+00:00"
             }
           ],
           "gloss": "to say, tell, announce, communicate, inform",
@@ -1355,7 +1428,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. long 3 m. sg.",
           "writingSystem": "alphabetic"
         },
         {
@@ -1375,11 +1448,12 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00284"
+              "id": "ULR-00284",
+              "sense": "ULR-00284-2"
             }
           ],
           "parallels": [],
-          "pos": "vb Gpass prefc. 3 m. sg.",
+          "pos": "vb Gpass prefc. long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1403,7 +1477,7 @@
         {
           "signSpan": "yrgm",
           "surface": "yrgm",
-          "tokenId": 214471
+          "tokenId": 351129
         }
       ]
     },
@@ -1430,7 +1504,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 1 c. sg. + energic -n + 3 m. sg. suff.",
+          "pos": "vb D prefc. long/vol. 1 c. sg. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
@@ -1454,7 +1528,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg. + energic -n + 3 m. sg. suff.",
+          "pos": "vb G prefc. long/vol. 1 c. sg. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1478,7 +1552,7 @@
         {
           "signSpan": "aḫnnn",
           "surface": "aḫnnn",
-          "tokenId": 214472
+          "tokenId": 351130
         }
       ]
     },
@@ -1529,7 +1603,7 @@
         {
           "signSpan": "w ",
           "surface": "w",
-          "tokenId": 214473
+          "tokenId": 351131
         }
       ]
     },
@@ -1545,6 +1619,29 @@
                   "text": "DULAT alternative sequence: “and I will proceed to requisition it”; the text's unusual initial-i spelling is explicit."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“I will seize”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-iii",
+                    "page": "108"
+                  },
+                  "source": "tcs",
+                  "text": "COS III, p. 108"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:34:13+00:00"
             }
           ],
           "gloss": "to requisition, take",
@@ -1557,7 +1654,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg.",
+          "pos": "vb G prefc. long/vol. 1 c. sg.",
           "writingSystem": "alphabetic"
         },
         {
@@ -1577,11 +1674,11 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "unresolved": "unidentified"
+              "id": "ULR-n41bd3"
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg.",
+          "pos": "vb G prefc. long/vol. 1 c. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1605,14 +1702,14 @@
         {
           "signSpan": "iḫd",
           "surface": "iḫd",
-          "tokenId": 214474
+          "tokenId": 351132
         }
       ]
     }
   ],
   "corpus": {
-    "sha256": "d0e84ec06cc9ebe0c2e5dfeb887d80f9433975a1c7f3254bfa9a4e165e89b948",
-    "tfVersion": "0.4.0",
+    "sha256": "41b800e907eff0664641d7d622b3fd3179a6513d16e4ae415f794421335ff9ab",
+    "tfVersion": "0.5.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
   "schemaVersion": 4,

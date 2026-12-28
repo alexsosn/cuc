@@ -38,7 +38,7 @@
         {
           "signSpan": "l ",
           "surface": "l",
-          "tokenId": 214916
+          "tokenId": 351583
         }
       ]
     },
@@ -81,7 +81,7 @@
         {
           "signSpan": "mlkt . ",
           "surface": "mlkt",
-          "tokenId": 214917
+          "tokenId": 351584
         }
       ]
     },
@@ -123,7 +123,7 @@
         {
           "signSpan": "u[m]y",
           "surface": "umy",
-          "tokenId": 214918
+          "tokenId": 351585
         }
       ]
     },
@@ -166,7 +166,7 @@
         {
           "signSpan": "rgm . ",
           "surface": "rgm",
-          "tokenId": 214919
+          "tokenId": 351586
         }
       ]
     },
@@ -209,7 +209,7 @@
         {
           "signSpan": "tḥm",
           "surface": "tḥm",
-          "tokenId": 214920
+          "tokenId": 351587
         }
       ]
     },
@@ -251,7 +251,7 @@
         {
           "signSpan": "mlk . ",
           "surface": "mlk",
-          "tokenId": 214921
+          "tokenId": 351588
         }
       ]
     },
@@ -293,7 +293,7 @@
         {
           "signSpan": "bnk",
           "surface": "bnk",
-          "tokenId": 214922
+          "tokenId": 351589
         }
       ]
     },
@@ -335,7 +335,7 @@
         {
           "signSpan": "l . ",
           "surface": "l",
-          "tokenId": 214923
+          "tokenId": 351590
         }
       ]
     },
@@ -349,7 +349,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-02813"
+              "id": "ULR-02813",
+              "sense": "ULR-02813-1"
             }
           ],
           "parallels": [],
@@ -377,7 +378,7 @@
         {
           "signSpan": "pʿn . ",
           "surface": "pˤn",
-          "tokenId": 214924
+          "tokenId": 351591
         }
       ]
     },
@@ -419,7 +420,7 @@
         {
           "signSpan": "umy",
           "surface": "umy",
-          "tokenId": 214925
+          "tokenId": 351592
         }
       ]
     },
@@ -433,7 +434,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00266"
+              "id": "ULR-00266",
+              "sense": "ULR-00266-1"
             }
           ],
           "parallels": [],
@@ -461,7 +463,7 @@
         {
           "signSpan": "qlt . ",
           "surface": "qlt",
-          "tokenId": 214926
+          "tokenId": 351593
         }
       ]
     },
@@ -503,7 +505,7 @@
         {
           "signSpan": "ly . ",
           "surface": "ly",
-          "tokenId": 214927
+          "tokenId": 351594
         }
       ]
     },
@@ -545,7 +547,7 @@
         {
           "signSpan": "u[m]y",
           "surface": "umy",
-          "tokenId": 214928
+          "tokenId": 351595
         }
       ]
     },
@@ -559,7 +561,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00391"
+              "id": "ULR-00391",
+              "sense": "ULR-00391-1"
             }
           ],
           "parallels": [],
@@ -587,7 +590,7 @@
         {
           "signSpan": "yšlm . ",
           "surface": "yšlm",
-          "tokenId": 214929
+          "tokenId": 351596
         }
       ]
     },
@@ -629,7 +632,7 @@
         {
           "signSpan": "ilm",
           "surface": "ilm",
-          "tokenId": 214930
+          "tokenId": 351597
         }
       ]
     },
@@ -637,7 +640,31 @@
       "alternatives": [
         {
           "analysis": "!t!(nġr[:w+k=",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A wish in the greeting formula: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "555"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 555"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:38:08+00:00"
+            }
+          ],
           "gloss": "to protect",
           "id": "c94c52ed-fc73-59d0-a5ce-7b6999eb1b6e",
           "language": "ugaritic",
@@ -648,7 +675,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. pl. + 2 f. sg. suff.",
+          "pos": "vb G prefc. juss. 3 m. pl. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -672,7 +699,7 @@
         {
           "signSpan": "tġrk . ",
           "surface": "tġrk",
-          "tokenId": 214931
+          "tokenId": 351598
         }
       ]
     },
@@ -686,11 +713,12 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00391"
+              "id": "ULR-00391",
+              "sense": "ULR-00391-3"
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 3 m. pl. + 2 f. sg. suff.",
+          "pos": "vb D prefc. juss. 3 m. pl. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -714,7 +742,7 @@
         {
           "signSpan": "tš[l]mk",
           "surface": "tšlmk",
-          "tokenId": 214932
+          "tokenId": 351599
         }
       ]
     },
@@ -780,7 +808,7 @@
         {
           "signSpan": "hlny . ",
           "surface": "hlny",
-          "tokenId": 214933
+          "tokenId": 351600
         }
       ]
     },
@@ -794,7 +822,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -822,7 +851,7 @@
         {
           "signSpan": "ʿmny . ",
           "surface": "ˤmny",
-          "tokenId": 214934
+          "tokenId": 351601
         }
       ]
     },
@@ -864,7 +893,7 @@
         {
           "signSpan": "šlm",
           "surface": "šlm",
-          "tokenId": 214935
+          "tokenId": 351602
         }
       ]
     },
@@ -906,7 +935,7 @@
         {
           "signSpan": "w . ",
           "surface": "w",
-          "tokenId": 214936
+          "tokenId": 351603
         }
       ]
     },
@@ -948,7 +977,7 @@
         {
           "signSpan": "ṯmt . ",
           "surface": "ṯmt",
-          "tokenId": 214937
+          "tokenId": 351604
         }
       ]
     },
@@ -962,7 +991,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -990,7 +1020,7 @@
         {
           "signSpan": "ʿm [ ] ",
           "surface": "ˤm",
-          "tokenId": 214938
+          "tokenId": 351605
         }
       ]
     },
@@ -1032,7 +1062,7 @@
         {
           "signSpan": "[u]my",
           "surface": "umy",
-          "tokenId": 214939
+          "tokenId": 351606
         }
       ]
     },
@@ -1046,7 +1076,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-02217"
+              "id": "ULR-02217",
+              "sense": "ULR-02217-1"
             }
           ],
           "parallels": [],
@@ -1074,7 +1105,7 @@
         {
           "signSpan": "mnm . ",
           "surface": "mnm",
-          "tokenId": 214940
+          "tokenId": 351607
         }
       ]
     },
@@ -1116,7 +1147,7 @@
         {
           "signSpan": "šl[m]",
           "surface": "šlm",
-          "tokenId": 214941
+          "tokenId": 351608
         }
       ]
     },
@@ -1158,7 +1189,7 @@
         {
           "signSpan": "w . ",
           "surface": "w",
-          "tokenId": 214942
+          "tokenId": 351609
         }
       ]
     },
@@ -1201,7 +1232,7 @@
         {
           "signSpan": "rgm [ ] ",
           "surface": "rgm",
-          "tokenId": 214943
+          "tokenId": 351610
         }
       ]
     },
@@ -1244,7 +1275,7 @@
         {
           "signSpan": "[ṯṯb ]  ",
           "surface": "ṯṯb",
-          "tokenId": 214944
+          "tokenId": 351611
         }
       ]
     },
@@ -1286,7 +1317,7 @@
         {
           "signSpan": "ly",
           "surface": "ly",
-          "tokenId": 214945
+          "tokenId": 351612
         }
       ]
     },
@@ -1352,7 +1383,7 @@
         {
           "signSpan": "hlny . ",
           "surface": "hlny",
-          "tokenId": 214946
+          "tokenId": 351613
         }
       ]
     },
@@ -1366,7 +1397,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -1394,7 +1426,7 @@
         {
           "signSpan": "ʿmn",
           "surface": "ˤmn",
-          "tokenId": 214947
+          "tokenId": 351614
         }
       ]
     },
@@ -1436,7 +1468,7 @@
         {
           "signSpan": "mlk . ",
           "surface": "mlk",
-          "tokenId": 214948
+          "tokenId": 351615
         }
       ]
     },
@@ -1478,7 +1510,7 @@
         {
           "signSpan": "b . ",
           "surface": "b",
-          "tokenId": 214949
+          "tokenId": 351616
         }
       ]
     },
@@ -1505,7 +1537,7 @@
             }
           ],
           "parallels": [],
-          "pos": "TN sg. abs. gen.",
+          "pos": "TN gender? sg. abs. gen.",
           "writingSystem": "alphabetic"
         },
         {
@@ -1551,6 +1583,32 @@
           ],
           "reading": "ty ndr",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "(ṯ&tyndr/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "One word, with no divider on the tablet: the name of a place, as in KTU 2.13:14, Cunchillos 1989 (TO II), p. 323."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
+            }
+          ],
+          "gloss": "Ṯyndr",
+          "id": "e86ef015-bfbf-4bcc-a9b9-beeaa19d2e72",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN gender? sg. abs. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "d93e3146-a480-5e6c-821d-8fb43d907861",
@@ -1573,7 +1631,7 @@
         {
           "signSpan": "tyndr ",
           "surface": "tyndr",
-          "tokenId": 214950
+          "tokenId": 351617
         }
       ]
     },
@@ -1630,19 +1688,6 @@
                   "kind": "citation",
                   "locator": {
                     "book": "hawley",
-                    "page": "729"
-                  },
-                  "source": "hawley",
-                  "text": "Hawley 2003, p. 729"
-                },
-                {
-                  "kind": "text",
-                  "text": "So also "
-                },
-                {
-                  "kind": "citation",
-                  "locator": {
-                    "book": "hawley",
                     "page": "741"
                   },
                   "source": "hawley",
@@ -1654,6 +1699,16 @@
                 }
               ],
               "created": "2026-12-22T10:50:37.445483+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Here I am at Ṯyndr with the king”: Cunchillos 1989 (TO II), pp. 322–323."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
             }
           ],
           "gloss": "I am",
@@ -1737,11 +1792,11 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "unresolved": "unidentified"
+              "id": "ULR-p47eh9"
             }
           ],
           "parallels": [],
-          "pos": "n. sg. abs. acc.",
+          "pos": "n. gender? sg. abs. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1765,7 +1820,7 @@
         {
           "signSpan": "iṯt . ",
           "surface": "iṯt",
-          "tokenId": 214951
+          "tokenId": 351618
         }
       ]
     },
@@ -1807,7 +1862,7 @@
         {
           "signSpan": "w . ",
           "surface": "w",
-          "tokenId": 214952
+          "tokenId": 351619
         }
       ]
     },
@@ -1849,7 +1904,7 @@
         {
           "signSpan": "ht",
           "surface": "ht",
-          "tokenId": 214953
+          "tokenId": 351620
         }
       ]
     },
@@ -1865,6 +1920,16 @@
                   "text": "DULAT identifies Ysny as a personal name; it records verbal and common-noun interpretations as dissenting readings."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Cunchillos 1989 (TO II), pp. 323–324 restores a different first letter, ḫsny, and guesses “my squire” for it."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
             }
           ],
           "gloss": "Ysny",
@@ -1900,7 +1965,7 @@
         {
           "signSpan": "ysny . ",
           "surface": "ysny",
-          "tokenId": 214954
+          "tokenId": 351621
         }
       ]
     },
@@ -1916,6 +1981,16 @@
                   "text": "DULAT reads “Ysny is his courier”; Bordreuil-Pardee instead understands “his vow.”"
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“My squire is his courier”: Cunchillos 1989 (TO II), pp. 323–324."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
             }
           ],
           "gloss": "express messenger, courier",
@@ -1951,7 +2026,7 @@
         {
           "signSpan": "uḏrh",
           "surface": "uḏrh",
-          "tokenId": 214955
+          "tokenId": 351622
         }
       ]
     },
@@ -1993,7 +2068,7 @@
         {
           "signSpan": "w . ",
           "surface": "w",
-          "tokenId": 214956
+          "tokenId": 351623
         }
       ]
     },
@@ -2036,7 +2111,7 @@
         {
           "signSpan": "hm . ",
           "surface": "hm",
-          "tokenId": 214957
+          "tokenId": 351624
         }
       ]
     },
@@ -2054,7 +2129,7 @@
             }
           ],
           "parallels": [],
-          "pos": "TN sg. abs. nom.",
+          "pos": "TN gender? sg. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2078,7 +2153,7 @@
         {
           "signSpan": "ḫt .",
           "surface": "ḫt",
-          "tokenId": 214958
+          "tokenId": 351625
         }
       ]
     },
@@ -2086,7 +2161,18 @@
       "alternatives": [
         {
           "analysis": "ˤl(y[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“If the Hittite attacks”; “to do wrong” is another proposal: Cunchillos 1989 (TO II), p. 324."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
+            }
+          ],
           "gloss": "to attack",
           "id": "4674f2ea-ef0d-5f11-8cda-4f38b3d53c1f",
           "language": "ugaritic",
@@ -2120,7 +2206,7 @@
         {
           "signSpan": "ʿl . ",
           "surface": "ˤl",
-          "tokenId": 214959
+          "tokenId": 351626
         }
       ]
     },
@@ -2162,7 +2248,7 @@
         {
           "signSpan": "w . ",
           "surface": "w",
-          "tokenId": 214960
+          "tokenId": 351627
         }
       ]
     },
@@ -2176,7 +2262,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00149"
+              "id": "ULR-00149",
+              "sense": "ULR-00149-1"
             }
           ],
           "parallels": [],
@@ -2204,7 +2291,7 @@
         {
           "signSpan": "likt",
           "surface": "likt",
-          "tokenId": 214961
+          "tokenId": 351628
         }
       ]
     },
@@ -2218,7 +2305,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -2246,7 +2334,7 @@
         {
           "signSpan": "ʿmk . ",
           "surface": "ˤmk",
-          "tokenId": 214962
+          "tokenId": 351629
         }
       ]
     },
@@ -2288,7 +2376,7 @@
         {
           "signSpan": "w . ",
           "surface": "w",
-          "tokenId": 214963
+          "tokenId": 351630
         }
       ]
     },
@@ -2331,7 +2419,7 @@
         {
           "signSpan": "hm",
           "surface": "hm",
-          "tokenId": 214964
+          "tokenId": 351631
         }
       ]
     },
@@ -2373,7 +2461,7 @@
         {
           "signSpan": "l . ",
           "surface": "l",
-          "tokenId": 214965
+          "tokenId": 351632
         }
       ]
     },
@@ -2415,7 +2503,7 @@
         {
           "signSpan": "ʿl . ",
           "surface": "ˤl",
-          "tokenId": 214966
+          "tokenId": 351633
         }
       ]
     },
@@ -2457,7 +2545,7 @@
         {
           "signSpan": "w . ",
           "surface": "w",
-          "tokenId": 214967
+          "tokenId": 351634
         }
       ]
     },
@@ -2465,17 +2553,29 @@
       "alternatives": [
         {
           "analysis": "!!l(ʔ&ak[/~m",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The infinitive strengthens the verb, “I will send in any case”: Cunchillos 1989 (TO II), p. 324."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
+            }
+          ],
           "gloss": "to send (a message)",
           "id": "82c68fd6-a373-5ab7-90e4-05ab356b8a09",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00149"
+              "id": "ULR-00149",
+              "sense": "ULR-00149-1"
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. abs. + encl. -m",
+          "pos": "vb G inf. abs. loc. + encl. -m",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2499,7 +2599,7 @@
         {
           "signSpan": "lakm",
           "surface": "lakm",
-          "tokenId": 214968
+          "tokenId": 351635
         }
       ]
     },
@@ -2507,17 +2607,42 @@
       "alternatives": [
         {
           "analysis": "!(ʔ&i!l(ʔ&ak[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“I will certainly send”, a statement about the future: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "687"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 687"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:38:08+00:00"
+            }
+          ],
           "gloss": "to send (a message)",
           "id": "eef94e84-7be9-5c93-9c3f-be3ee129c295",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00149"
+              "id": "ULR-00149",
+              "sense": "ULR-00149-1"
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg.",
+          "pos": "vb G prefc. long 1 c. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2541,7 +2666,7 @@
         {
           "signSpan": "ilak . ",
           "surface": "ilak",
-          "tokenId": 214969
+          "tokenId": 351636
         }
       ]
     },
@@ -2583,7 +2708,7 @@
         {
           "signSpan": "w . ",
           "surface": "w",
-          "tokenId": 214970
+          "tokenId": 351637
         }
       ]
     },
@@ -2597,7 +2722,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00917"
+              "id": "ULR-00917",
+              "sense": "ULR-00917-2"
             }
           ],
           "parallels": [],
@@ -2625,7 +2751,7 @@
         {
           "signSpan": "at",
           "surface": "at",
-          "tokenId": 214971
+          "tokenId": 351638
         }
       ]
     },
@@ -2667,7 +2793,7 @@
         {
           "signSpan": "umy . ",
           "surface": "umy",
-          "tokenId": 214972
+          "tokenId": 351639
         }
       ]
     },
@@ -2709,7 +2835,7 @@
         {
           "signSpan": "al . ",
           "surface": "al",
-          "tokenId": 214973
+          "tokenId": 351640
         }
       ]
     },
@@ -2749,6 +2875,16 @@
                   "text": "Cunchillos reads /d-ḥ-l/, as recorded under DULAT's /d-ḥ-ṣ/ entry; Tania independently adopts this lexical substitution."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Do not be afraid”: Cunchillos 1989 (TO II), p. 324."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
             }
           ],
           "gloss": "to fear",
@@ -2785,7 +2921,7 @@
         {
           "signSpan": "tdḥṣ ",
           "surface": "tdḥṣ",
-          "tokenId": 214974
+          "tokenId": 351641
         }
       ]
     },
@@ -2827,7 +2963,7 @@
         {
           "signSpan": "w . ",
           "surface": "w",
-          "tokenId": 214975
+          "tokenId": 351642
         }
       ]
     },
@@ -2870,7 +3006,7 @@
         {
           "signSpan": "ap . ",
           "surface": "ap",
-          "tokenId": 214976
+          "tokenId": 351643
         }
       ]
     },
@@ -2912,7 +3048,7 @@
         {
           "signSpan": "mhkm",
           "surface": "mhkm",
-          "tokenId": 214977
+          "tokenId": 351644
         }
       ]
     },
@@ -2954,7 +3090,7 @@
         {
           "signSpan": "b . ",
           "surface": "b",
-          "tokenId": 214978
+          "tokenId": 351645
         }
       ]
     },
@@ -2997,7 +3133,7 @@
         {
           "signSpan": "lbk . ",
           "surface": "lbk",
-          "tokenId": 214979
+          "tokenId": 351646
         }
       ]
     },
@@ -3039,7 +3175,7 @@
         {
           "signSpan": "al .",
           "surface": "al",
-          "tokenId": 214980
+          "tokenId": 351647
         }
       ]
     },
@@ -3081,14 +3217,14 @@
         {
           "signSpan": "tšt",
           "surface": "tšt",
-          "tokenId": 214981
+          "tokenId": 351648
         }
       ]
     }
   ],
   "corpus": {
-    "sha256": "eb498f4b25f7ab3e328cf04c9b93092c1d3eb2fad328d55a1fd58206796bc076",
-    "tfVersion": "0.4.0",
+    "sha256": "348e736b044891294385bf711e2e54dc0699bbc6fce4874c4306ec708f24bd49",
+    "tfVersion": "0.5.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
   "schemaVersion": 4,

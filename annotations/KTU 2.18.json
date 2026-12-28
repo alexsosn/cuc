@@ -38,7 +38,7 @@
         {
           "signSpan": "[     ]x   ",
           "surface": "x",
-          "tokenId": 214565
+          "tokenId": 351223
         }
       ]
     },
@@ -56,7 +56,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. sg.",
+          "pos": "n. f. sg. state? case?",
           "writingSystem": "alphabetic"
         },
         {
@@ -71,7 +71,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg.",
+          "pos": "n. m. sg. state? case?",
           "writingSystem": "alphabetic"
         },
         {
@@ -86,7 +86,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. cstr.",
+          "pos": "n. m. pl. cstr. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -110,7 +110,7 @@
         {
           "signSpan": "bt[              ]              ",
           "surface": "bt",
-          "tokenId": 214566
+          "tokenId": 351224
         }
       ]
     },
@@ -152,7 +152,7 @@
         {
           "signSpan": "[     ]n   ",
           "surface": "n",
-          "tokenId": 214567
+          "tokenId": 351225
         }
       ]
     },
@@ -175,11 +175,11 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04038"
+              "id": "ULR-r7nzjn"
             }
           ],
           "parallels": [],
-          "pos": "DN m. sg.",
+          "pos": "DN m. sg. abs. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -203,7 +203,7 @@
         {
           "signSpan": "šḥr . ",
           "surface": "šḥr",
-          "tokenId": 214568
+          "tokenId": 351226
         }
       ]
     },
@@ -245,7 +245,7 @@
         {
           "signSpan": "[         ]         ",
           "surface": "",
-          "tokenId": 214569
+          "tokenId": 351227
         }
       ]
     },
@@ -287,7 +287,7 @@
         {
           "signSpan": "[     ]x   ",
           "surface": "x",
-          "tokenId": 214570
+          "tokenId": 351228
         }
       ]
     },
@@ -338,7 +338,7 @@
         {
           "signSpan": "al . ",
           "surface": "al",
-          "tokenId": 214571
+          "tokenId": 351229
         }
       ]
     },
@@ -390,7 +390,7 @@
         {
           "signSpan": "ytbʿ",
           "surface": "ytbˤ",
-          "tokenId": 214572
+          "tokenId": 351230
         }
       ]
     },
@@ -441,7 +441,7 @@
         {
           "signSpan": "[     ]l  ",
           "surface": "l",
-          "tokenId": 214573
+          "tokenId": 351231
         }
       ]
     },
@@ -483,7 +483,7 @@
         {
           "signSpan": "adn . ",
           "surface": "adn",
-          "tokenId": 214574
+          "tokenId": 351232
         }
       ]
     },
@@ -525,7 +525,7 @@
         {
           "signSpan": "ḥwt",
           "surface": "ḥwt",
-          "tokenId": 214575
+          "tokenId": 351233
         }
       ]
     },
@@ -567,7 +567,7 @@
         {
           "signSpan": "[     ]h   ",
           "surface": "h",
-          "tokenId": 214576
+          "tokenId": 351234
         }
       ]
     },
@@ -609,7 +609,7 @@
         {
           "signSpan": "w ",
           "surface": "w",
-          "tokenId": 214577
+          "tokenId": 351235
         }
       ]
     },
@@ -660,7 +660,7 @@
         {
           "signSpan": "yššil",
           "surface": "yššil",
-          "tokenId": 214578
+          "tokenId": 351236
         }
       ]
     },
@@ -687,7 +687,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. cstr.",
+          "pos": "n. m. pl. cstr. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -711,14 +711,14 @@
         {
           "signSpan": "[                 ]ġlp[     ]     ",
           "surface": "ġlp",
-          "tokenId": 214579
+          "tokenId": 351237
         }
       ]
     }
   ],
   "corpus": {
-    "sha256": "4978568b1e8f23c57189736bd011b661bbb8f7d016b4887a74e437bc2ce7322b",
-    "tfVersion": "0.4.0",
+    "sha256": "24e5fac0f7748789cfce5de5550d0e50dd6655c9f4089406f4545d0198e2bca7",
+    "tfVersion": "0.5.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
   "schemaVersion": 4,

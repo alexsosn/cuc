@@ -38,7 +38,7 @@
         {
           "signSpan": "[    ]x[    ]    ",
           "surface": "x",
-          "tokenId": 216122
+          "tokenId": 352796
         }
       ]
     },
@@ -91,7 +91,7 @@
         {
           "signSpan": "[    ]mḫ[    ]    ",
           "surface": "mḫ",
-          "tokenId": 216123
+          "tokenId": 352797
         }
       ]
     },
@@ -133,7 +133,7 @@
         {
           "signSpan": "[    ]xr   ",
           "surface": "xr",
-          "tokenId": 216124
+          "tokenId": 352798
         }
       ]
     },
@@ -197,7 +197,7 @@
         {
           "signSpan": "tbʿ[    ]    ",
           "surface": "tbˤ",
-          "tokenId": 216125
+          "tokenId": 352799
         }
       ]
     },
@@ -239,7 +239,7 @@
         {
           "signSpan": "[     ]     ",
           "surface": "",
-          "tokenId": 216126
+          "tokenId": 352800
         }
       ]
     },
@@ -257,7 +257,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs.",
+          "pos": "n. m. sg. abs. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -281,7 +281,7 @@
         {
           "signSpan": "[m]lk   ",
           "surface": "mlk",
-          "tokenId": 216127
+          "tokenId": 352801
         }
       ]
     },
@@ -306,7 +306,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -334,7 +335,7 @@
         {
           "signSpan": "ʿm[    ]    ",
           "surface": "ˤm",
-          "tokenId": 216128
+          "tokenId": 352802
         }
       ]
     },
@@ -374,7 +375,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. prefix? 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -398,7 +399,7 @@
         {
           "signSpan": "[    ]ykn[    ]    ",
           "surface": "ykn",
-          "tokenId": 216129
+          "tokenId": 352803
         }
       ]
     },
@@ -440,14 +441,14 @@
         {
           "signSpan": "[    ]x[    ]    ",
           "surface": "x",
-          "tokenId": 216130
+          "tokenId": 352804
         }
       ]
     }
   ],
   "corpus": {
-    "sha256": "0960807856fdaa9b654dc9dd0f028e2e53fd30db3aff15eca9e075533909352b",
-    "tfVersion": "0.4.0",
+    "sha256": "d396fc25b8b47c7a059f87bca38def43c76c35a783e1f43055875425d1e6b0bd",
+    "tfVersion": "0.5.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
   "schemaVersion": 4,

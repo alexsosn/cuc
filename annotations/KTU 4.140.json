@@ -1,0 +1,68 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯpty/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A small fragment: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 312. DULAT reads ṯpṭy, a personal name, with a question mark."
+                }
+              ],
+              "created": "2026-12-24T16:14:13+00:00"
+            }
+          ],
+          "gloss": "Ṯpty",
+          "id": "eac74a00-59a9-4668-bc77-a289778a7ee5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04886"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:14:13+00:00"
+      },
+      "id": "dd5ce86b-aa52-5f56-bd35-34859566aea8",
+      "target": {
+        "end": {
+          "line": "KTU 4.140 2",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "ṯpty ",
+        "prefix": "xxxx [         ]\n",
+        "start": {
+          "line": "KTU 4.140 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[           ]"
+      },
+      "words": [
+        {
+          "signSpan": "ṯpty ",
+          "surface": "ṯpty",
+          "tokenId": 363687
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "b01ce380632c18c27c12174bb3595f20e76767c30022d1cc334586d13aa3b8b6",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.140"
+}

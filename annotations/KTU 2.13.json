@@ -47,7 +47,7 @@
         {
           "signSpan": "l . ",
           "surface": "l",
-          "tokenId": 214360
+          "tokenId": 351017
         }
       ]
     },
@@ -90,7 +90,7 @@
         {
           "signSpan": "mlkt",
           "surface": "mlkt",
-          "tokenId": 214361
+          "tokenId": 351018
         }
       ]
     },
@@ -141,7 +141,7 @@
         {
           "signSpan": "[[adt]]umy   ",
           "surface": "adtumy",
-          "tokenId": 214362
+          "tokenId": 351019
         }
       ]
     },
@@ -193,7 +193,7 @@
         {
           "signSpan": "rgm",
           "surface": "rgm",
-          "tokenId": 214363
+          "tokenId": 351020
         }
       ]
     },
@@ -245,7 +245,7 @@
         {
           "signSpan": "tḥm . ",
           "surface": "tḥm",
-          "tokenId": 214364
+          "tokenId": 351021
         }
       ]
     },
@@ -296,7 +296,7 @@
         {
           "signSpan": "mlk",
           "surface": "mlk",
-          "tokenId": 214365
+          "tokenId": 351022
         }
       ]
     },
@@ -347,7 +347,7 @@
         {
           "signSpan": "bnk .",
           "surface": "bnk",
-          "tokenId": 214366
+          "tokenId": 351023
         }
       ]
     },
@@ -389,7 +389,7 @@
         {
           "signSpan": "l . ",
           "surface": "l",
-          "tokenId": 214367
+          "tokenId": 351024
         }
       ]
     },
@@ -412,7 +412,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-02813"
+              "id": "ULR-02813",
+              "sense": "ULR-02813-1"
             }
           ],
           "parallels": [],
@@ -440,7 +441,7 @@
         {
           "signSpan": "pʿn . ",
           "surface": "pˤn",
-          "tokenId": 214368
+          "tokenId": 351025
         }
       ]
     },
@@ -491,7 +492,7 @@
         {
           "signSpan": "umy",
           "surface": "umy",
-          "tokenId": 214369
+          "tokenId": 351026
         }
       ]
     },
@@ -514,7 +515,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00266"
+              "id": "ULR-00266",
+              "sense": "ULR-00266-1"
             }
           ],
           "parallels": [],
@@ -542,7 +544,7 @@
         {
           "signSpan": "qlt . ",
           "surface": "qlt",
-          "tokenId": 214370
+          "tokenId": 351027
         }
       ]
     },
@@ -593,7 +595,7 @@
         {
           "signSpan": "l . ",
           "surface": "l",
-          "tokenId": 214371
+          "tokenId": 351028
         }
       ]
     },
@@ -644,7 +646,7 @@
         {
           "signSpan": "umy",
           "surface": "umy",
-          "tokenId": 214372
+          "tokenId": 351029
         }
       ]
     },
@@ -667,7 +669,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00391"
+              "id": "ULR-00391",
+              "sense": "ULR-00391-1"
             }
           ],
           "parallels": [],
@@ -695,7 +698,7 @@
         {
           "signSpan": "yšlm . ",
           "surface": "yšlm",
-          "tokenId": 214373
+          "tokenId": 351030
         }
       ]
     },
@@ -746,7 +749,7 @@
         {
           "signSpan": "ilm",
           "surface": "ilm",
-          "tokenId": 214374
+          "tokenId": 351031
         }
       ]
     },
@@ -762,6 +765,29 @@
                   "text": "The subject is ỉlm and the feminine object is the queen/mother; compare DULAT's identical blessing ỉlm tġrk tšlmk."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A wish in the greeting formula: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "555"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 555"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:34:13+00:00"
             }
           ],
           "gloss": "to protect",
@@ -774,7 +800,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. pl. + 2 f. sg. suff.",
+          "pos": "vb G prefc. juss. 3 m. pl. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -798,7 +824,7 @@
         {
           "signSpan": "tġrk . ",
           "surface": "tġrk",
-          "tokenId": 214375
+          "tokenId": 351032
         }
       ]
     },
@@ -821,11 +847,12 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00391"
+              "id": "ULR-00391",
+              "sense": "ULR-00391-3"
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 3 m. pl. + 2 f. sg. suff.",
+          "pos": "vb D prefc. juss. 3 m. pl. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -849,7 +876,7 @@
         {
           "signSpan": "tšlmk",
           "surface": "tšlmk",
-          "tokenId": 214376
+          "tokenId": 351033
         }
       ]
     },
@@ -909,7 +936,7 @@
         {
           "signSpan": "hln[[k]]y   ",
           "surface": "hlnky",
-          "tokenId": 214377
+          "tokenId": 351034
         }
       ]
     },
@@ -941,7 +968,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -969,7 +997,7 @@
         {
           "signSpan": "ʿmny",
           "surface": "ˤmny",
-          "tokenId": 214378
+          "tokenId": 351035
         }
       ]
     },
@@ -1020,7 +1048,7 @@
         {
           "signSpan": "kll . ",
           "surface": "kll",
-          "tokenId": 214379
+          "tokenId": 351036
         }
       ]
     },
@@ -1060,6 +1088,16 @@
                   "text": "Alternative verbal reading retained because DULAT and the published Cunchillos/Pardee interpretations license it; Tropper §92.238b prefers the noun."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Here with us everything is well”: Cunchillos 1989 (TO II), p. 288."
+                }
+              ],
+              "created": "2026-12-24T12:09:12+00:00"
             }
           ],
           "gloss": "to be well, do well, be in peace",
@@ -1067,7 +1105,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00391"
+              "id": "ULR-00391",
+              "sense": "ULR-00391-1"
             }
           ],
           "parallels": [],
@@ -1095,7 +1134,7 @@
         {
           "signSpan": "šlm",
           "surface": "šlm",
-          "tokenId": 214380
+          "tokenId": 351037
         }
       ]
     },
@@ -1155,7 +1194,7 @@
         {
           "signSpan": "ṯmny . ",
           "surface": "ṯmny",
-          "tokenId": 214381
+          "tokenId": 351038
         }
       ]
     },
@@ -1178,7 +1217,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -1206,7 +1246,7 @@
         {
           "signSpan": "ʿm . ",
           "surface": "ˤm",
-          "tokenId": 214382
+          "tokenId": 351039
         }
       ]
     },
@@ -1248,7 +1288,7 @@
         {
           "signSpan": "umy",
           "surface": "umy",
-          "tokenId": 214383
+          "tokenId": 351040
         }
       ]
     },
@@ -1271,7 +1311,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-02217"
+              "id": "ULR-02217",
+              "sense": "ULR-02217-1"
             }
           ],
           "parallels": [],
@@ -1299,7 +1340,7 @@
         {
           "signSpan": "mnm . ",
           "surface": "mnm",
-          "tokenId": 214384
+          "tokenId": 351041
         }
       ]
     },
@@ -1348,6 +1389,16 @@
                 }
               ],
               "internal": true
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A wish, “may everything be well there with my mother”: Cunchillos 1989 (TO II), p. 288."
+                }
+              ],
+              "created": "2026-12-24T12:09:12+00:00"
             }
           ],
           "gloss": "to be well, do well, be in peace",
@@ -1355,7 +1406,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00391"
+              "id": "ULR-00391",
+              "sense": "ULR-00391-1"
             }
           ],
           "parallels": [],
@@ -1383,7 +1435,7 @@
         {
           "signSpan": "šlm",
           "surface": "šlm",
-          "tokenId": 214385
+          "tokenId": 351042
         }
       ]
     },
@@ -1425,7 +1477,7 @@
         {
           "signSpan": "w . ",
           "surface": "w",
-          "tokenId": 214386
+          "tokenId": 351043
         }
       ]
     },
@@ -1477,7 +1529,7 @@
         {
           "signSpan": "rgm . ",
           "surface": "rgm",
-          "tokenId": 214387
+          "tokenId": 351044
         }
       ]
     },
@@ -1529,7 +1581,7 @@
         {
           "signSpan": "ṯṯb . ",
           "surface": "ṯṯb",
-          "tokenId": 214388
+          "tokenId": 351045
         }
       ]
     },
@@ -1580,7 +1632,7 @@
         {
           "signSpan": "ly",
           "surface": "ly",
-          "tokenId": 214389
+          "tokenId": 351046
         }
       ]
     },
@@ -1640,7 +1692,7 @@
         {
           "signSpan": "bm . ",
           "surface": "bm",
-          "tokenId": 214390
+          "tokenId": 351047
         }
       ]
     },
@@ -1676,7 +1728,7 @@
             }
           ],
           "parallels": [],
-          "pos": "TN sg. abs. gen.",
+          "pos": "TN gender? sg. abs. gen.",
           "writingSystem": "alphabetic"
         },
         {
@@ -1722,6 +1774,33 @@
           ],
           "reading": "ty [[n]]dr",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "(ṯ&tyndr/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "One word, with no divider on the tablet: the name of a place, perhaps Hurrian: Cunchillos 1989 (TO II), p. 289. The edition takes the n as erased; here it is kept."
+                }
+              ],
+              "created": "2026-12-24T12:09:12+00:00"
+            }
+          ],
+          "gloss": "Ṯyndr",
+          "id": "f84ef40c-f6c4-4db2-9be3-fda58cd71350",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN gender? sg. abs. gen.",
+          "reading": "tyndr",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "5edcb3d4-3fb0-5899-8e03-e70498089911",
@@ -1744,7 +1823,7 @@
         {
           "signSpan": "ty[[n]]dr  ",
           "surface": "tyndr",
-          "tokenId": 214391
+          "tokenId": 351048
         }
       ]
     },
@@ -1829,6 +1908,16 @@
                 }
               ],
               "created": "2026-12-22T10:50:37.445483+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“At Ṯyndr I am with the queen”: Cunchillos 1989 (TO II), p. 289."
+                }
+              ],
+              "created": "2026-12-24T12:09:12+00:00"
             }
           ],
           "gloss": "I am",
@@ -1912,11 +2001,11 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "unresolved": "unidentified"
+              "id": "ULR-p47eh9"
             }
           ],
           "parallels": [],
-          "pos": "n. sg. abs. acc.",
+          "pos": "n. gender? sg. abs. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1940,7 +2029,7 @@
         {
           "signSpan": "iṯt . ",
           "surface": "iṯt",
-          "tokenId": 214392
+          "tokenId": 351049
         }
       ]
     },
@@ -1963,7 +2052,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -1991,7 +2081,7 @@
         {
           "signSpan": "ʿmn . ",
           "surface": "ˤmn",
-          "tokenId": 214393
+          "tokenId": 351050
         }
       ]
     },
@@ -2007,6 +2097,16 @@
                   "text": "Genitive after ʕmn in DULAT's exact phrase ỉṯt ʕmn mlkt; lexical final -t follows the feminine-overlap rule."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The last letter is not certain; “our king” (mlkn) is another possible reading: Cunchillos 1989 (TO II), p. 289."
+                }
+              ],
+              "created": "2026-12-24T12:09:12+00:00"
             }
           ],
           "gloss": "queen",
@@ -2043,7 +2143,7 @@
         {
           "signSpan": "mlkt",
           "surface": "mlkt",
-          "tokenId": 214394
+          "tokenId": 351051
         }
       ]
     },
@@ -2085,7 +2185,7 @@
         {
           "signSpan": "w . ",
           "surface": "w",
-          "tokenId": 214395
+          "tokenId": 351052
         }
       ]
     },
@@ -2115,6 +2215,33 @@
           "parallels": [],
           "pos": "n. m. pl. cstr. acc. + 1 c. sg. suff.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "rgm/+y",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“My affairs are finished”: Cunchillos 1989 (TO II), p. 290."
+                }
+              ],
+              "created": "2026-12-24T12:09:12+00:00"
+            }
+          ],
+          "gloss": "affair, matter",
+          "id": "7dbeac2a-7ea5-413b-95f3-e1e2dc36af20",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02978",
+              "sense": "ULR-02978-4"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. cstr. nom. + 1 c. sg. suff.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "b7ba4492-a21c-53b8-9f71-75a695f2072e",
@@ -2137,7 +2264,7 @@
         {
           "signSpan": "rgmy . ",
           "surface": "rgmy",
-          "tokenId": 214396
+          "tokenId": 351053
         }
       ]
     },
@@ -2188,7 +2315,7 @@
         {
           "signSpan": "l",
           "surface": "l",
-          "tokenId": 214397
+          "tokenId": 351054
         }
       ]
     },
@@ -2228,6 +2355,33 @@
           "pos": "vb G suffc. 3 f. sg.",
           "reading": "[[qḥ]]lq<ḥ>t",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!qt(y[:w",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“My affairs are finished”: tqt, a prefix form of a verb known from Akkadian, after a reading of Dietrich: Cunchillos 1989 (TO II), p. 290."
+                }
+              ],
+              "created": "2026-12-24T12:09:12+00:00"
+            }
+          ],
+          "gloss": "to be finished",
+          "id": "012b4f3d-8e47-4754-9f48-69c9adaa33ef",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. prefix? 3 m. pl.",
+          "reading": "tqt",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "12a23e92-5385-564d-afb0-1e7243ed16b0",
@@ -2250,7 +2404,7 @@
         {
           "signSpan": "[[qḥ]]lqt   ",
           "surface": "qḥlqt",
-          "tokenId": 214398
+          "tokenId": 351055
         }
       ]
     },
@@ -2292,7 +2446,7 @@
         {
           "signSpan": "w . ",
           "surface": "w",
-          "tokenId": 214399
+          "tokenId": 351056
         }
       ]
     },
@@ -2344,7 +2498,7 @@
         {
           "signSpan": "pn",
           "surface": "pn",
-          "tokenId": 214400
+          "tokenId": 351057
         }
       ]
     },
@@ -2395,7 +2549,7 @@
         {
           "signSpan": "mlk . ",
           "surface": "mlk",
-          "tokenId": 214401
+          "tokenId": 351058
         }
       ]
     },
@@ -2435,6 +2589,16 @@
                   "text": "Alternative semantic agreement with singular “countenance” (Tropper §75.527; DULAT translates “has shone”)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The face of the king shines for us”, that is, he is well disposed: Cunchillos 1989 (TO II), p. 290."
+                }
+              ],
+              "created": "2026-12-24T12:09:12+00:00"
             }
           ],
           "gloss": "to shine",
@@ -2470,7 +2634,7 @@
         {
           "signSpan": "nr ",
           "surface": "nr",
-          "tokenId": 214402
+          "tokenId": 351059
         }
       ]
     },
@@ -2521,14 +2685,14 @@
         {
           "signSpan": "bn",
           "surface": "bn",
-          "tokenId": 214403
+          "tokenId": 351060
         }
       ]
     }
   ],
   "corpus": {
-    "sha256": "ce99800ab174e0da590afa8d83fdfbfec2bb5313b43ad6f425ed83835c1cf3fc",
-    "tfVersion": "0.4.0",
+    "sha256": "a538c1316921c5d0221670d9f4aebd8061f140b39914d0e7b797599ed5610e8d",
+    "tfVersion": "0.5.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
   "schemaVersion": 4,
