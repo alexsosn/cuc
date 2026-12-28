@@ -22,6 +22,7 @@ from linter.lint import (
     row_has_baal_verbal_missing_slash,
     row_has_mixed_baal_dn_labourer_reading,
     split_analysis_for_lexeme_and_clitics,
+    todo_markers_in_comment,
     variant_has_baad_plus_n,
     variant_has_lexeme_terminal_single_suffix_split,
     variant_has_suffix_payload_linked_dulat,
@@ -30,6 +31,10 @@ from linter.lint import (
 
 
 class LinterWarningPredicateTest(unittest.TestCase):
+    def test_todo_markers_match_words_not_suffix_fragments(self) -> None:
+        self.assertEqual(todo_markers_in_comment("Fix this TODO repair"), ["todo", "fix", "repair"])
+        self.assertEqual(todo_markers_in_comment("3 m. sg. suffix retained"), [])
+
     def test_lexeme_t_split_without_reconstructed_t_detected(self) -> None:
         self.assertTrue(analysis_has_lexeme_t_split_without_reconstructed_t("thm/t"))
 
@@ -125,12 +130,18 @@ class LinterWarningPredicateTest(unittest.TestCase):
         self.assertEqual(required_verb_stem_markers_from_pos("vb Lt"), {":l"})
         self.assertEqual(required_verb_stem_markers_from_pos("vb R"), {":r"})
         self.assertEqual(required_verb_stem_markers_from_pos("vb Gpass"), {":pass"})
-        self.assertEqual(required_verb_stem_markers_from_pos("vb D/L"), {":d", ":l"})
+        # A stem that is left open needs only the markers that all of the alternatives have.
+        self.assertEqual(required_verb_stem_markers_from_pos("vb D/L"), set())
+        self.assertEqual(required_verb_stem_markers_from_pos("vb D/Dpass"), set())
+        self.assertFalse(missing_required_n_assimilation_marker("!y!qtl[", "vb G/N prefc. 3 m. sg."))
+        self.assertTrue(missing_required_n_assimilation_marker("!y!qtl[", "vb N prefc. 3 m. sg."))
         self.assertEqual(required_verb_stem_markers_from_pos("vb. n. D"), set())
 
     def test_missing_required_verb_markers_detected(self) -> None:
         self.assertEqual(missing_required_verb_stem_markers("kbd[", "vb D"), [":d"])
         self.assertEqual(missing_required_verb_stem_markers("!y!knn[+h", "vb L"), [":l"])
+        self.assertEqual(missing_required_verb_stem_markers("!t!ġl(y[", "vb G/D prefc."), [])
+        self.assertEqual(missing_required_verb_stem_markers("!y!](t&ṯ](yṯb[", "vb Gt prefc."), [])
         self.assertEqual(missing_required_verb_stem_markers("qtl[:pass", "vb Gpass"), [])
         self.assertEqual(missing_required_verb_stem_markers("ktl/", "vb D"), [])
 
@@ -170,7 +181,14 @@ class LinterWarningPredicateTest(unittest.TestCase):
         self.assertTrue(analysis_has_invalid_enclitic_plus("bˤd~+n"))
         self.assertFalse(analysis_has_invalid_enclitic_plus("bˤd~n"))
 
+    def test_fused_nun_is_written_before_its_suffix(self) -> None:
+        self.assertFalse(analysis_has_invalid_enclitic_plus("!t!l(ʔ&u(y(I)[~(n&a+(h&n"))
+        self.assertTrue(analysis_has_invalid_enclitic_plus("!t!l(ʔ&u(y(I)[~+(n&an"))
+
     def test_homonym_marked_suffix_or_enclitic_is_invalid(self) -> None:
+        self.assertTrue(analysis_has_homonym_marked_n_clitic("~m(II)"))
+        self.assertTrue(analysis_has_homonym_marked_n_clitic("mn~m(II)"))
+        self.assertFalse(analysis_has_homonym_marked_n_clitic("ym(I)/t=~m"))
         self.assertTrue(analysis_has_homonym_marked_n_clitic("ˤl(I)+n(I)"))
         self.assertTrue(analysis_has_homonym_marked_n_clitic("!t!ṣḥ[+n(II)"))
         self.assertTrue(analysis_has_homonym_marked_n_clitic("x~n(III)"))

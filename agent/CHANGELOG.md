@@ -1,3 +1,149 @@
+## 2026-12-20
+
+- The lexicon has the Hurrian words of the alphabetic texts: 192 lexemes from
+  Th. Richter's glossary (pp. 512–544), each linked to its article and page. Its
+  articles on Ugaritic words and loanwords are linked to 137 Ugaritic lexemes,
+  2 of them new. 16 articles that name no word, such as misreadings, are listed
+  in `lexicon/unlinked-entries.json`. The glosses are preliminary (`decided:
+  auto`); 38 words are unexplained in the glossary.
+- `python -m agent.lexicon add-words` adds the words of a dictionary to the
+  lexicon.
+
+## 2026-12-17
+
+- A field is empty when nothing is known; `?` is no longer a value in
+  `annotations/` and `auto_parsing/0.4.0`. `lexemes` says why a word has no
+  lexeme: `unidentified`, `not-found` or `ambiguous`. The annotations were
+  converted with `python -m agent.annotations upgrade` and the tables were
+  regenerated; nothing else in them changed. The linter's rows still show `?`.
+- An editor can save the lexemes that a reviewer chose, without DULAT labels.
+- `python -m agent.annotations lexemes` lists what is left on each tablet.
+
+## 2026-12-16
+
+- Annotation files have schema version 3. Each alternative names lexemes of
+  `lexicon/` in `lexemes`, in place of `dulat`, `glos` and `richter`. All files in
+  `annotations/` were converted with `python -m agent.annotations upgrade`. The
+  DULAT labels that the linter and the editor show are unchanged.
+- The parser writes `lexemes` for Ugaritic words. `auto_parsing/0.4.0` was
+  regenerated; nothing else in it changed. Tables of older TF versions do not
+  have the field.
+- `python -m agent.annotations lexemes` lists the analyses whose lexeme a person
+  has to decide.
+
+## 2026-12-11
+
+- The automatic tables are JSON (`auto_parsing/<TF version>/KTU *.json`). Each
+  word has its `language` and `writingSystem` beside its alternatives. The
+  analyses of all four versions are unchanged.
+- The linter, the pre-commit hook, the reports and the audit scripts read these
+  tables and `annotations/KTU *.json`. The reviewed TSV files, their TSV export
+  and the scripts that wrote them are gone.
+- The linter applies the Ugaritic rules only to words whose `language` is
+  `ugaritic`, and in annotation files only to alternatives whose `language` is
+  `ugaritic`.
+- Annotation files have schema version 2. Each alternative has a list of
+  `comments`, each with its own author, in place of `comment` and `reviewNotes`.
+  All files in `annotations/` were converted with `python -m agent.annotations
+  upgrade`. Their texts and lint results are unchanged.
+- In annotation files each alternative has its own `language` and
+  `writingSystem`, so the analyses of one word can read it in different
+  languages. `upgrade` moves the fields of an annotation to its alternatives.
+- The language of a word is recorded only in its `language` field. The editing
+  code no longer looks for "No Ugaritic analysis (...)." comments.
+- `language` also accepts `sumerian`, `hittite` and `egyptian`, and
+  `writingSystem` accepts `alphabetic-short` and `hieroglyphic`.
+- The parser stops if the output directory belongs to another TF version than
+  the source. A table is replaced as a whole, never left half written.
+- The release test checks how many words of each language have an analysis.
+
+## 2026-08-13
+
+- Added the source-backed KTU 2.18:5 Š-stem analysis of `yššil`
+  (/š-ʔ-l/, Tropper §§74.622.1, 74.622.3) and the DULAT/Burns divine-name
+  classification of `šḥr` to the parser's reviewed override sources.
+- Expanded DULAT's initial-consonant alternation notation during lemma lookup,
+  so an entry such as `s:śkn (I)` is indexed under both `skn` and `śkn`.
+  This lets the ordinary surface-faithful analysis `skn(I)/` resolve to the
+  attested “prefect” homonym instead of falling back to unrelated `skn`
+  homonyms.
+- Made generic parsing overrides exact-surface-and-analysis scoped for DULAT
+  stem-inventory discrepancies, matching the existing reconstruction override
+  behavior. This preserves source-backed alternatives such as Tropper's D and
+  Dpass readings of KTU 2.16:12 `twḥln` without hiding related, unlisted stem
+  errors.
+- Added focused regressions proving that an exact override is informational
+  while a second analysis of the same surface remains an error unless it is
+  independently listed.
+- Extended that exact-pair scope to DULAT comment/analysis discrepancies, so
+  documented grammatical segmentations (`hnn~y`, `ṯmn~y`) do not broadly
+  whitelist other analyses of the same lexeme.
+- Personal-pronoun person/gender/number enrichment now normalizes to DULAT's
+  coarse `pers. pn.` head during POS validation, while remaining present in
+  the reviewed feature bundle.
+
+## 2026-08-05
+
+- The linter now reports an analysis whose lexical skeleton contradicts the
+  DULAT entry declared in column 4. Both columns could be individually valid
+  while naming different entries, so neither the DULAT lookup nor the surface
+  reconstruction noticed: `!y!mṣḫ[` resolves to the real entry `mṣḫ` while its
+  own column 4 declares `/m-ṣ-ḥ/`, and the row linted clean.
+- Restricted to skeletons of equal length, because a shorter or longer analysis
+  base is normally correct — DULAT lemmatises plurale tantum whole (`ddy`
+  against declared `ddym`), keeps deverbal nouns as their own entries (`nṣṣ`
+  against `mšṣṣ`), and carries both biconsonantal and triconsonantal roots for
+  one verb (`bn` against `/b-n-y/`). Aleph and ayin spellings are folded so
+  `sʔd` against `sỉd` does not read as a radical difference.
+- Measured before landing: 46 occurrences over `reviewed/` without the length
+  restriction, 1 with it (`ištmdh`, an unmarked Gt sibilant assimilation against
+  declared `/ṣ-m-d/`); 28 over `auto_parsing/0.2.8/KTU 1.*`, where the parser
+  writes `ṯt`, `ṣat` and `im` bare against declared `ṯn (I)`, `/y-ṣ-ʔ/` and
+  `hm (II)` — reviewed data marks the same words `ṯ(n(t(II)/t` and
+  `!!(yṣ(ʔ&a[(t/t`.
+- Added regressions in:
+  - `tests/test_linter_lexeme_radical_mismatch.py`
+- Verified with:
+  - `./.venv/bin/python -m unittest discover -s tests -t tests` (983 tests)
+
+## 2026-07-22
+
+- Operationalized Notarius, Chapter 6 on the Gt-stem as the project skill
+  `parse-ugaritic-gt-stems`, including a conservative TSV audit and an
+  evidence guide that separates explicit morphology from semantic typology.
+- Extended verbal candidate generation for secure Gt patterns with elided
+  root-initial `/n/` or `/h/`, I-aleph vowel spellings, and the Gt 1cs `i-`
+  preformative; firm `vb Gt` POS labels now require the written `]t]` marker,
+  while `Gt?` remains exempt.
+- Corrected six reviewed Gt analyses (`yitmr`, `its`, `ttpl`, and three
+  `/h-l-k/` forms) without promoting the debated assimilated `yṯṯbn` reading.
+- Regenerated the 12 firm Gt rows missing `]t]` in automatic parsing 0.2.8;
+  the scoped pass removes 12 lint errors without changing unrelated rows.
+
+- Added sign-span-aware lexical lookup for safely interpreted KTU editorial
+  notation. Content inside `[[...]]` and `{...}` can now be removed for DULAT
+  candidate lookup after the full sign span is validated against the normalized
+  physical surface; rendering still uses that physical surface and therefore
+  marks excluded signs with `&` (for example `g[[m]]pn` -> `g&mpn(III)/`).
+- Missing `<...>` and restored `[...]` signs remain part of the normalized
+  reading. Parenthetical remarks, internal dividers, mismatching sign spans,
+  and empty or one-letter corrected forms do not create automatic aliases.
+- Added DULAT-gated suffix N-stem realization for restored initial nun and
+  final aleph vocalization: `<n>ḫtu` now parses end to end as
+  `]n]ḫt(ʔ[&u`, `vb N suffc. 3 m. sg.`.
+- The direct-attestation index now unions exact references from
+  `dulat_reverse_refs` with the narrower `attestations` table, allowing a
+  corrected editorial lookup to retain all homonyms and then prune by exact
+  textual evidence (for example `KTU 1.5 I:12` selects `gpn (III)`).
+
+- Corrected suffix-conjugation N-stem encoding when the formative nun coincides
+  with root-initial `/n/`: the written nun is now marked as `]n]` and the
+  lexical radical as reconstructed `(n` (for example `/n-š-y/` `nšt` is
+  `]n](nš(y[t`).
+- Extended verbal candidate generation and the N-stem normalization step to
+  emit this encoding, and taught the linter that `]n]` satisfies the explicit
+  non-G stem-marker requirement.
+
 ## 2026-03-11
 
 - Reference-specific DULAT sense definitions are now used for non-verbal entries during TSV rendering, not only for verbs.

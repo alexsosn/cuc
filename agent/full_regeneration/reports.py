@@ -12,8 +12,9 @@ from typing import Any
 from reviewed_evaluation import (
     EvaluationTargetResolver,
     MorphologyAgreementScorer,
-    MorphologyTsvLoader,
+    MorphologyLoader,
 )
+from tablet_json import tablet_name
 
 _SCORING_SUMMARY_KEYS = (
     "compared_ids",
@@ -68,15 +69,20 @@ class ScoringReportWriter:
 
     def __init__(self, reports_dir: Path) -> None:
         self.reports_dir = reports_dir
-        self._loader = MorphologyTsvLoader()
+        self._loader = MorphologyLoader()
         self._resolver = EvaluationTargetResolver()
         self._scorer = MorphologyAgreementScorer()
 
-    def generate(self, *, reviewed_root: Path, auto_root: Path) -> ScoringArtifacts:
+    def generate(
+        self, *, reviewed_root: Path, auto_root: Path, files: tuple[str, ...] = (),
+    ) -> ScoringArtifacts:
         previous = self._load_json(self.reports_dir / "reviewed_morphology_report.json")
         self._write_previous_snapshot(previous)
 
         pairs = self._resolver.resolve(reviewed_root, auto_root)
+        if files:
+            names = {tablet_name(name) for name in files}
+            pairs = [pair for pair in pairs if tablet_name(pair.label) in names]
         file_results = []
         for pair in pairs:
             reviewed = self._loader.load(pair.reviewed_path)
@@ -95,6 +101,8 @@ class ScoringReportWriter:
             file_results=file_results,
         )
         payload = aggregate.to_dict()
+        if files:
+            payload["requested_files"] = list(files)
         self.reports_dir.mkdir(parents=True, exist_ok=True)
         self._write_json(self.reports_dir / "reviewed_morphology_report.current.json", payload)
         self._write_json(self.reports_dir / "reviewed_morphology_report.json", payload)

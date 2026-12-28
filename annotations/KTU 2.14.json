@@ -1,0 +1,2226 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "tḥm/",
+          "comments": [],
+          "gloss": "message",
+          "id": "8c0163c2-1ad0-5c37-aeb4-5a0effeb6765",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03372",
+              "sense": "ULR-03372-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "1f636fd2-30eb-5bf6-b601-5fe066abb951",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "tḥm . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 2.14 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "i[[x]]wrḏn\nl iwrpḫn \nbny"
+      },
+      "words": [
+        {
+          "signSpan": "tḥm . ",
+          "surface": "tḥm",
+          "tokenId": 214404
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "iwrḏn/",
+          "comments": [],
+          "gloss": "ỉwrḏn",
+          "id": "016af257-db16-58fb-bff4-5f78db24beac",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01682"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "72bbc342-a69e-567c-935c-986f217e6511",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 1",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "i[[x]]wrḏn",
+        "prefix": "tḥm . ",
+        "start": {
+          "line": "KTU 2.14 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\nl iwrpḫn \nbny . aḫy . r"
+      },
+      "words": [
+        {
+          "signSpan": "i[[x]]wrḏn",
+          "surface": "ixwrḏn",
+          "tokenId": 214405
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [],
+          "gloss": "to",
+          "id": "6fd8d9b0-81dc-5d5a-93c5-62f311b270d4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "b0141104-fd21-507c-abcd-2abfaf7c771f",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 2",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "l ",
+        "prefix": "tḥm . i[[x]]wrḏn\n",
+        "start": {
+          "line": "KTU 2.14 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "iwrpḫn \nbny . aḫy . rgm\n"
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 214406
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "iwrp(z&ḫn/",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT attests the PN as ỉwrpzn at KTU 2.14:2; the written ḫ corresponds to its z."
+                }
+              ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: DULAT has this name as ỉwrpzn, with z where the corpus text has ḫ. Is the sign z on the tablet, or did the scribe write ḫ by mistake? If the sign is only read differently, write the reading in the reading field."
+                }
+              ],
+              "created": "2026-12-22T15:58:00+00:00",
+              "internal": true
+            }
+          ],
+          "gloss": "ỉwrpzn",
+          "id": "cc9bf2a1-2155-5c7a-91aa-f4fd4112fc1c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01676"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "f042fdda-a01f-5572-8c67-2186a73cd294",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 2",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "iwrpḫn ",
+        "prefix": "tḥm . i[[x]]wrḏn\nl ",
+        "start": {
+          "line": "KTU 2.14 2",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "\nbny . aḫy . rgm\nilm . t"
+      },
+      "words": [
+        {
+          "signSpan": "iwrpḫn ",
+          "surface": "iwrpḫn",
+          "tokenId": 214407
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/+y",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT punctuates the address “to PN, my son and brother, say.” Genitive apposition to the addressee after l, parallel to aḫy."
+                }
+              ]
+            }
+          ],
+          "gloss": "son",
+          "id": "78bfd728-1923-5a48-8e77-775f7117ef5b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. cstr. gen. + 1 c. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "86961a4d-ece1-5822-a1fe-81f1a15d741a",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "bny . ",
+        "prefix": " . i[[x]]wrḏn\nl iwrpḫn \n",
+        "start": {
+          "line": "KTU 2.14 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "aḫy . rgm\nilm . tġrk\ntšl"
+      },
+      "words": [
+        {
+          "signSpan": "bny . ",
+          "surface": "bny",
+          "tokenId": 214408
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "aḫ(I)/+y",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper §33.215.31 identifies aḫy at KTU 2.14:3 as the genitive suffixed form."
+                }
+              ]
+            }
+          ],
+          "gloss": "brother, friend",
+          "id": "a783f385-de66-5110-b6af-3bf0d5f5f5f6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00980"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. cstr. gen. + 1 c. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "3a1098cb-8163-5def-ae8f-a6545d9780e8",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 3",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "aḫy . ",
+        "prefix": "x]]wrḏn\nl iwrpḫn \nbny . ",
+        "start": {
+          "line": "KTU 2.14 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "rgm\nilm . tġrk\ntšlmk\niky"
+      },
+      "words": [
+        {
+          "signSpan": "aḫy . ",
+          "surface": "aḫy",
+          "tokenId": 214409
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!!rgm[",
+          "comments": [],
+          "gloss": "to say",
+          "id": "1fd4355c-2dd5-596b-b5db-099b5b3b14f6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00284",
+              "sense": "ULR-00284-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G impv. m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "520a237e-1293-5863-a4c2-25efa33d3634",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 3",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "rgm",
+        "prefix": "n\nl iwrpḫn \nbny . aḫy . ",
+        "start": {
+          "line": "KTU 2.14 3",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "\nilm . tġrk\ntšlmk\niky . "
+      },
+      "words": [
+        {
+          "signSpan": "rgm",
+          "surface": "rgm",
+          "tokenId": 214410
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "il(I)/m",
+          "comments": [],
+          "gloss": "god",
+          "id": "cc62ee99-feb3-59e5-8e97-3ec7579ccaf8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01551"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "d5e33aa7-2738-5dd6-9054-c2b89cd41559",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 4",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ilm . ",
+        "prefix": "iwrpḫn \nbny . aḫy . rgm\n",
+        "start": {
+          "line": "KTU 2.14 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "tġrk\ntšlmk\niky . lḥt\nspr"
+      },
+      "words": [
+        {
+          "signSpan": "ilm . ",
+          "surface": "ilm",
+          "tokenId": 214411
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!t!(nġr[:w+k",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper §75.42 analyses tġr-k in the letter formula as G-prefix 3 m. pl. plus object suffix."
+                }
+              ]
+            }
+          ],
+          "gloss": "to protect, guard",
+          "id": "a3a1f3ea-e05a-56e2-89bd-47fbc40a6d68",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00221",
+              "sense": "ULR-00221-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. 3 m. pl. + 2 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "3bc53fe8-1c58-590e-8b52-6a6a205fa6df",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 4",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "tġrk",
+        "prefix": " \nbny . aḫy . rgm\nilm . ",
+        "start": {
+          "line": "KTU 2.14 4",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\ntšlmk\niky . lḥt\nspr . d"
+      },
+      "words": [
+        {
+          "signSpan": "tġrk",
+          "surface": "tġrk",
+          "tokenId": 214412
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!t!šlm[:d:w+k",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper p. 555 analyses tšlm-k in this formula as D-prefix 3 m. pl. plus object suffix."
+                }
+              ]
+            }
+          ],
+          "gloss": "to restore / preserve health",
+          "id": "fc47527a-1270-56d4-a266-2f21f143c45c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00391"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb D prefc. 3 m. pl. + 2 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "02f4b3ed-752d-5c0d-af7c-43fc10ec03e3",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 5",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "tšlmk",
+        "prefix": " . aḫy . rgm\nilm . tġrk\n",
+        "start": {
+          "line": "KTU 2.14 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\niky . lḥt\nspr . d likt\n"
+      },
+      "words": [
+        {
+          "signSpan": "tšlmk",
+          "surface": "tšlmk",
+          "tokenId": 214413
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ik~y",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper §89.32 analyses iky in this line as ik plus enclitic -y."
+                }
+              ]
+            },
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Earlier review of iky as iky: or ik~y \"how\" with y enclitic DULAT 44"
+                }
+              ],
+              "internal": true
+            }
+          ],
+          "gloss": "what of?",
+          "id": "c37b2d92-3724-5096-9e3a-680c317297a9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01550"
+            }
+          ],
+          "parallels": [],
+          "pos": "interr. + encl. -y",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "7944b1e8-401c-5db4-8418-b542ec1326a0",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 6",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "iky . ",
+        "prefix": " . rgm\nilm . tġrk\ntšlmk\n",
+        "start": {
+          "line": "KTU 2.14 6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "lḥt\nspr . d likt\nʿm .try"
+      },
+      "words": [
+        {
+          "signSpan": "iky . ",
+          "surface": "iky",
+          "tokenId": 214414
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "lḥ(II)/t=",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper pp. 298, 851 analyses lḥt as a masculine plural and as the head of the construct phrase lḥt spr, “letter-tablet.”"
+                }
+              ]
+            }
+          ],
+          "gloss": "missive",
+          "id": "368b0315-c4e0-52c6-85cf-7bc07eb82f04",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02051"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "fbf9002d-44cc-598e-8bc4-b4a437e51260",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 6",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "lḥt",
+        "prefix": "\nilm . tġrk\ntšlmk\niky . ",
+        "start": {
+          "line": "KTU 2.14 6",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\nspr . d likt\nʿm .tryl\nm"
+      },
+      "words": [
+        {
+          "signSpan": "lḥt",
+          "surface": "lḥt",
+          "tokenId": 214415
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "spr(II)/",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT directly cites lḥt spr d lỉkt at this line; Tropper §91.336 treats spr as the genitive qualifier of lḥt."
+                }
+              ]
+            }
+          ],
+          "gloss": "letter, message",
+          "id": "200c1f6f-0f6c-5f9c-b333-33122534bb92",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03141"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "81230224-0715-5099-8966-4d0b89fee216",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 7",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "spr . ",
+        "prefix": " . tġrk\ntšlmk\niky . lḥt\n",
+        "start": {
+          "line": "KTU 2.14 7",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "d likt\nʿm .tryl\nmhy . rg"
+      },
+      "words": [
+        {
+          "signSpan": "spr . ",
+          "surface": "spr",
+          "tokenId": 214416
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "d",
+          "comments": [],
+          "gloss": "which",
+          "id": "6ecfc194-cdec-55c4-a9bf-09b033c4f5b3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01200"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "c96aab42-2023-5971-83ce-350a1bf7dfec",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 7",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "d ",
+        "prefix": "k\ntšlmk\niky . lḥt\nspr . ",
+        "start": {
+          "line": "KTU 2.14 7",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "likt\nʿm .tryl\nmhy . rgmt"
+      },
+      "words": [
+        {
+          "signSpan": "d ",
+          "surface": "d",
+          "tokenId": 214417
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(ʔ&ik[t",
+          "comments": [],
+          "gloss": "to send (a message)",
+          "id": "8cb59858-0a2f-559c-8d7e-bfa05a65664e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00149"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 1 c. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "d71d890c-ab59-5892-ba30-0808079b5463",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 7",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "likt",
+        "prefix": "tšlmk\niky . lḥt\nspr . d ",
+        "start": {
+          "line": "KTU 2.14 7",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\nʿm .tryl\nmhy . rgmt\nw h"
+      },
+      "words": [
+        {
+          "signSpan": "likt",
+          "surface": "likt",
+          "tokenId": 214418
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT reads two words at KTU 2.14:8, ʕm ṯryl, “to Ṯaryelli.”"
+                }
+              ]
+            }
+          ],
+          "id": "2ee49a19-bd55-5745-a957-cae745835d78",
+          "language": "ugaritic",
+          "parallels": [],
+          "parts": [
+            {
+              "analysis": "ˤm(I)",
+              "gloss": "to",
+              "lexemes": [
+                {
+                  "id": "ULR-04150"
+                }
+              ],
+              "pos": "prep."
+            },
+            {
+              "analysis": "(ṯ&tryl/",
+              "gloss": "queen of Ugarit",
+              "lexemes": [
+                {
+                  "id": "ULR-04925"
+                }
+              ],
+              "pos": "PN sg. abs. gen."
+            }
+          ],
+          "reading": "ˤm tryl",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "a814123e-a8cf-5120-9241-f069a2a46544",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 8",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ʿm .tryl",
+        "prefix": "\niky . lḥt\nspr . d likt\n",
+        "start": {
+          "line": "KTU 2.14 8",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nmhy . rgmt\nw ht . aḫy\nb"
+      },
+      "words": [
+        {
+          "signSpan": "ʿm .tryl",
+          "surface": "ˤmtryl",
+          "tokenId": 214419
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mh~y",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper §§44.22, 89.35 analyses mhy as the interrogative mh plus enclitic -y."
+                }
+              ]
+            }
+          ],
+          "gloss": "what?",
+          "id": "663231a8-2370-5462-beb6-25c3138a8822",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02065",
+              "sense": "ULR-02065-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "interr. pn. + encl. -y",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "fa2c51c3-c3f8-59e4-97c3-41adb7af4379",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 9",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "mhy . ",
+        "prefix": "t\nspr . d likt\nʿm .tryl\n",
+        "start": {
+          "line": "KTU 2.14 9",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "rgmt\nw ht . aḫy\nbny . yš"
+      },
+      "words": [
+        {
+          "signSpan": "mhy . ",
+          "surface": "mhy",
+          "tokenId": 214420
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "rgm[t===",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper §76.521.2 reads mhy rgmt, “what did she say?”"
+                }
+              ]
+            }
+          ],
+          "gloss": "to say, tell, announce, communicate, inform",
+          "id": "9c422197-0a98-5145-b9af-4166ce08721d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00284",
+              "sense": "ULR-00284-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 3 f. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "64af028d-3a27-54ad-8def-9f1d27b82d8c",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 9",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "rgmt",
+        "prefix": ". d likt\nʿm .tryl\nmhy . ",
+        "start": {
+          "line": "KTU 2.14 9",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\nw ht . aḫy\nbny . yšal\nṯ"
+      },
+      "words": [
+        {
+          "signSpan": "rgmt",
+          "surface": "rgmt",
+          "tokenId": 214421
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "2b9cca99-4e89-5354-b1bd-a2bcca8673bf",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "4b984f7a-fdb4-5041-85e0-02a7714d46e2",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 10",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "w ",
+        "prefix": "ikt\nʿm .tryl\nmhy . rgmt\n",
+        "start": {
+          "line": "KTU 2.14 10",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ht . aḫy\nbny . yšal\nṯryl"
+      },
+      "words": [
+        {
+          "signSpan": "w ",
+          "surface": "w",
+          "tokenId": 214422
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ht",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT cites this line under sense 2; Tropper §81.21 treats ht as the presentation particle opening a new section of a letter."
+                }
+              ]
+            }
+          ],
+          "gloss": "now then",
+          "id": "e812742b-6dff-5d93-96d6-850dc3048fa6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01489"
+            }
+          ],
+          "parallels": [],
+          "pos": "adv.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "423b55c1-3dc5-5b96-a991-94903ab69150",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 10",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ht . ",
+        "prefix": "t\nʿm .tryl\nmhy . rgmt\nw ",
+        "start": {
+          "line": "KTU 2.14 10",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "aḫy\nbny . yšal\nṯryl . p "
+      },
+      "words": [
+        {
+          "signSpan": "ht . ",
+          "surface": "ht",
+          "tokenId": 214423
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "aḫ(I)/+y",
+          "comments": [],
+          "gloss": "brother, friend",
+          "id": "465e955f-ae18-5326-ada9-6079b37c8112",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00980"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. cstr. nom. + 1 c. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "38737a91-4961-512b-a187-bdd354174213",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 10",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "aḫy",
+        "prefix": ".tryl\nmhy . rgmt\nw ht . ",
+        "start": {
+          "line": "KTU 2.14 10",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\nbny . yšal\nṯryl . p rgm"
+      },
+      "words": [
+        {
+          "signSpan": "aḫy",
+          "surface": "aḫy",
+          "tokenId": 214424
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/+y",
+          "comments": [],
+          "gloss": "son",
+          "id": "52fa575b-e235-52bd-a1f0-d36775f35712",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. cstr. nom. + 1 c. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "1b43a859-e304-5543-abb1-b56667023d19",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 11",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "bny . ",
+        "prefix": "l\nmhy . rgmt\nw ht . aḫy\n",
+        "start": {
+          "line": "KTU 2.14 11",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "yšal\nṯryl . p rgmt\nl mlk"
+      },
+      "words": [
+        {
+          "signSpan": "bny . ",
+          "surface": "bny",
+          "tokenId": 214425
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!y!š(ʔ&al[",
+          "comments": [],
+          "gloss": "to ask, request in general",
+          "id": "ab6f136d-0872-516f-8671-ac94fda6caa4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00421"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "1a16a6cd-abff-5bba-87f6-c27198afe9c7",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 11",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "yšal",
+        "prefix": ". rgmt\nw ht . aḫy\nbny . ",
+        "start": {
+          "line": "KTU 2.14 11",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\nṯryl . p rgmt\nl mlk . š"
+      },
+      "words": [
+        {
+          "signSpan": "yšal",
+          "surface": "yšal",
+          "tokenId": 214426
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯryl/",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper §93.422.1 reads “my brother, my son, may ask Ṯaryelli.”"
+                }
+              ]
+            }
+          ],
+          "gloss": "queen of Ugarit",
+          "id": "127bd8e8-a3f6-5d5b-ac50-47f70e10c109",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04925"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN sg. abs. acc.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "ee1526e2-cae0-5a96-8382-40dc3fb0bae6",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 12",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ṯryl . ",
+        "prefix": "t\nw ht . aḫy\nbny . yšal\n",
+        "start": {
+          "line": "KTU 2.14 12",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "p rgmt\nl mlk . šmy\nw l i"
+      },
+      "words": [
+        {
+          "signSpan": "ṯryl . ",
+          "surface": "ṯryl",
+          "tokenId": 214427
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "p(I)",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT cites the explanatory use at this line; Tropper §83.122f treats p as introducing the requested instruction."
+                }
+              ]
+            }
+          ],
+          "gloss": "and",
+          "id": "91f4f419-171d-5952-9c35-da02fc04b64a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02660"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "39b19d24-3739-5ddd-9286-6601a639c646",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 12",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "p ",
+        "prefix": ". aḫy\nbny . yšal\nṯryl . ",
+        "start": {
+          "line": "KTU 2.14 12",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "rgmt\nl mlk . šmy\nw l i[["
+      },
+      "words": [
+        {
+          "signSpan": "p ",
+          "surface": "p",
+          "tokenId": 214428
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "rgm[&t:pass",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper p. 517 prefers Gpass 3 m. sg., “that my name be named.” The consonantal reading here is rgmt, while DULAT and Tropper cite rgm."
+                }
+              ]
+            }
+          ],
+          "gloss": "to be said, recited",
+          "id": "fe651f83-66a4-59af-b729-b66a43f907fa",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00284"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb Gpass suffc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!!rgm[&t",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper p. 517 alternative: G imperative, “name my name to the king.”"
+                }
+              ]
+            }
+          ],
+          "gloss": "to say, tell, announce, communicate, inform",
+          "id": "396aab15-eda3-5ddb-9bf4-95a0b4d04f5b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00284",
+              "sense": "ULR-00284-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G impv. m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!!rgm[/&t",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Elijah reads an infinitive absolute; Tropper p. 517 also lists a G infinitive with finite function, “she should mention.”"
+                }
+              ]
+            }
+          ],
+          "gloss": "to say, tell, announce, communicate, inform",
+          "id": "d0b518e2-343b-5dec-96af-30a451371bec",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00284",
+              "sense": "ULR-00284-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G inf.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "rgm[t===",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "'May Tarriyelli mention my name to the king': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "252"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 252"
+                },
+                {
+                  "kind": "text",
+                  "text": ". Hawley reads an infinitive: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "hawley",
+                    "page": "743"
+                  },
+                  "source": "hawley",
+                  "text": "Hawley 2003, p. 743"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T10:50:37.445483+00:00"
+            }
+          ],
+          "gloss": "to mention",
+          "id": "2a3e593f-7461-5d1b-9e0d-c7ad1cefd165",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00284"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 3 f. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "d7cf32bf-7f79-5d03-9018-375924887d98",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 12",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "rgmt",
+        "prefix": "aḫy\nbny . yšal\nṯryl . p ",
+        "start": {
+          "line": "KTU 2.14 12",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\nl mlk . šmy\nw l i[[x]]y"
+      },
+      "words": [
+        {
+          "signSpan": "rgmt",
+          "surface": "rgmt",
+          "tokenId": 214429
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [],
+          "gloss": "to",
+          "id": "fdb6662f-1e4b-5340-bba7-b22b018fd488",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "d9c23755-214b-5dbb-aa95-a3d6a6b2a13f",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 13",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "l ",
+        "prefix": "ny . yšal\nṯryl . p rgmt\n",
+        "start": {
+          "line": "KTU 2.14 13",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "mlk . šmy\nw l i[[x]]ytlm"
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 214430
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mlk(I)/",
+          "comments": [],
+          "gloss": "king",
+          "id": "471ebd26-c03a-5af8-b4ac-5b630ce8e0e0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05771"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "fa5cb23c-58a2-5a94-9e47-bed66b2a8c6e",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 13",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "mlk . ",
+        "prefix": " . yšal\nṯryl . p rgmt\nl ",
+        "start": {
+          "line": "KTU 2.14 13",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "šmy\nw l i[[x]]ytlm\nw ht "
+      },
+      "words": [
+        {
+          "signSpan": "mlk . ",
+          "surface": "mlk",
+          "tokenId": 214431
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šm(I)/+y",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper §93.342 translates p rgm l mlk šmy, “name my name to the king.”"
+                }
+              ]
+            }
+          ],
+          "gloss": "name",
+          "id": "603f8161-50b8-5797-92e4-145df4065412",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03919",
+              "sense": "ULR-03919-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. cstr. acc. + 1 c. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "3a6c728d-ab2e-52c7-92a3-d7d405ababab",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 13",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "šmy",
+        "prefix": "l\nṯryl . p rgmt\nl mlk . ",
+        "start": {
+          "line": "KTU 2.14 13",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\nw l i[[x]]ytlm\nw ht . a"
+      },
+      "words": [
+        {
+          "signSpan": "šmy",
+          "surface": "šmy",
+          "tokenId": 214432
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "ed7f7a08-a196-5e52-8704-734b381dd630",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "4834f7d5-766d-5696-a804-3920a751472f",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 14",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "w ",
+        "prefix": "yl . p rgmt\nl mlk . šmy\n",
+        "start": {
+          "line": "KTU 2.14 14",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "l i[[x]]ytlm\nw ht . aḫy\n"
+      },
+      "words": [
+        {
+          "signSpan": "w ",
+          "surface": "w",
+          "tokenId": 214433
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Earlier review of lixytlm as l(I) i(xytlm/: error two words"
+                }
+              ],
+              "internal": true
+            }
+          ],
+          "gloss": "to",
+          "id": "341c4bb7-9fe8-5fe6-8dc0-89fe48bb2aa7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "42a64124-afe6-5f53-90a5-8594cb1d1a85",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 14",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "l ",
+        "prefix": " . p rgmt\nl mlk . šmy\nw ",
+        "start": {
+          "line": "KTU 2.14 14",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "i[[x]]ytlm\nw ht . aḫy\nbn"
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 214434
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "iytlm/",
+          "comments": [],
+          "gloss": "ỉytlm",
+          "id": "eb3bd720-8239-5980-a4fb-8504fcf805cb",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01694"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "f5d7fbe2-8ab2-5809-8f73-d3cc5c126ed6",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 14",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "i[[x]]ytlm",
+        "prefix": " p rgmt\nl mlk . šmy\nw l ",
+        "start": {
+          "line": "KTU 2.14 14",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "\nw ht . aḫy\nbny . yšal\nṯ"
+      },
+      "words": [
+        {
+          "signSpan": "i[[x]]ytlm",
+          "surface": "ixytlm",
+          "tokenId": 214435
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "86d59b62-2e05-596a-a636-bc7a3153aca2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "c4718445-ff0b-57f6-badc-f00f5e33eeb9",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 15",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "w ",
+        "prefix": "lk . šmy\nw l i[[x]]ytlm\n",
+        "start": {
+          "line": "KTU 2.14 15",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ht . aḫy\nbny . yšal\nṯryl"
+      },
+      "words": [
+        {
+          "signSpan": "w ",
+          "surface": "w",
+          "tokenId": 214436
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ht",
+          "comments": [],
+          "gloss": "now then",
+          "id": "4c3ffc14-795a-504c-b2d8-8c19ce62a376",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01489"
+            }
+          ],
+          "parallels": [],
+          "pos": "adv.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "50abdc22-ad5b-53eb-afe3-86489a00d17b",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 15",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ht . ",
+        "prefix": " . šmy\nw l i[[x]]ytlm\nw ",
+        "start": {
+          "line": "KTU 2.14 15",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "aḫy\nbny . yšal\nṯryl . w "
+      },
+      "words": [
+        {
+          "signSpan": "ht . ",
+          "surface": "ht",
+          "tokenId": 214437
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "aḫ(I)/+y",
+          "comments": [],
+          "gloss": "brother (by blood)",
+          "id": "432118df-eeb0-5093-b37d-efe37b969f0d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00980"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. cstr. nom. + 1 c. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "813155f0-bfa1-557a-8985-4f074d729adb",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 15",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "aḫy",
+        "prefix": "y\nw l i[[x]]ytlm\nw ht . ",
+        "start": {
+          "line": "KTU 2.14 15",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\nbny . yšal\nṯryl . w rgm"
+      },
+      "words": [
+        {
+          "signSpan": "aḫy",
+          "surface": "aḫy",
+          "tokenId": 214438
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/+y",
+          "comments": [],
+          "gloss": "son",
+          "id": "3f7965c9-f62f-5139-9b79-d96b6d1a19d0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. cstr. nom. + 1 c. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "e9569879-2d65-5c60-866a-fce9ce6edb80",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 16",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "bny . ",
+        "prefix": "l i[[x]]ytlm\nw ht . aḫy\n",
+        "start": {
+          "line": "KTU 2.14 16",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "yšal\nṯryl . w rgm\nṯṯb . "
+      },
+      "words": [
+        {
+          "signSpan": "bny . ",
+          "surface": "bny",
+          "tokenId": 214439
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!y!š(ʔ&al[",
+          "comments": [],
+          "gloss": "to ask",
+          "id": "9f046b57-fd21-5487-b33a-7cb9cb91b665",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00421"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "81aa58c2-05c8-52a9-822c-249307e5a19d",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 16",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "yšal",
+        "prefix": "]]ytlm\nw ht . aḫy\nbny . ",
+        "start": {
+          "line": "KTU 2.14 16",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\nṯryl . w rgm\nṯṯb . l aḫ"
+      },
+      "words": [
+        {
+          "signSpan": "yšal",
+          "surface": "yšal",
+          "tokenId": 214440
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯryl/",
+          "comments": [],
+          "gloss": "queen of Ugarit",
+          "id": "d901fc78-e666-5d61-8898-e7ba55b81ac6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04925"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN sg. abs. acc.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "4e814d9a-f869-5617-b2cc-e46c63fd5d56",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 17",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ṯryl . ",
+        "prefix": "m\nw ht . aḫy\nbny . yšal\n",
+        "start": {
+          "line": "KTU 2.14 17",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "w rgm\nṯṯb . l aḫk\nl adnk"
+      },
+      "words": [
+        {
+          "signSpan": "ṯryl . ",
+          "surface": "ṯryl",
+          "tokenId": 214441
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "80bcb311-66b4-511c-bc35-5c62536630f7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "cc055dbe-3059-5b8a-8d66-07d3af89e737",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 17",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "w ",
+        "prefix": ". aḫy\nbny . yšal\nṯryl . ",
+        "start": {
+          "line": "KTU 2.14 17",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "rgm\nṯṯb . l aḫk\nl adnk"
+      },
+      "words": [
+        {
+          "signSpan": "w ",
+          "surface": "w",
+          "tokenId": 214442
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "rgm/",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT cites w rgm ṯṯb l ảḫk under the letter sense “answer”; Tropper §93.342 treats rgm as the direct object."
+                }
+              ]
+            },
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Earlier review: here it is a noun 'word'"
+                }
+              ],
+              "internal": true
+            }
+          ],
+          "gloss": "answer, reply",
+          "id": "be22ea1d-e18b-5cda-8bf2-0c213e46b9cf",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02978",
+              "sense": "ULR-02978-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. acc.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "5614d6e3-987a-58b3-b31c-4cb70f8d8f69",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 17",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "rgm",
+        "prefix": "aḫy\nbny . yšal\nṯryl . w ",
+        "start": {
+          "line": "KTU 2.14 17",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\nṯṯb . l aḫk\nl adnk"
+      },
+      "words": [
+        {
+          "signSpan": "rgm",
+          "surface": "rgm",
+          "tokenId": 214443
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!!](š&ṯ]ṯb[",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper p. 652 analyses ṯṯb at this line as the masculine-singular Š imperative, “send back.”"
+                }
+              ]
+            }
+          ],
+          "gloss": "to send (word)",
+          "id": "6fc3865c-bce4-5c41-9cc7-ddf878a4c6e9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00571"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb Š impv. m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "24bd47de-7fb0-5093-b59e-9e0178c7e336",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 18",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ṯṯb . ",
+        "prefix": "bny . yšal\nṯryl . w rgm\n",
+        "start": {
+          "line": "KTU 2.14 18",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "l aḫk\nl adnk"
+      },
+      "words": [
+        {
+          "signSpan": "ṯṯb . ",
+          "surface": "ṯṯb",
+          "tokenId": 214444
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [],
+          "gloss": "to",
+          "id": "8b8c4786-a00c-5a54-83f4-cca1f911761a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "f58d0695-9ccc-5fe8-8a68-847befa581f7",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 18",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "l ",
+        "prefix": "yšal\nṯryl . w rgm\nṯṯb . ",
+        "start": {
+          "line": "KTU 2.14 18",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "aḫk\nl adnk"
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 214445
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "aḫ(I)/+k",
+          "comments": [],
+          "gloss": "brother (by blood)",
+          "id": "364a91cd-bd11-5df5-94e0-becbd9a740fe",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00980"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. cstr. gen. + 2 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "b996cf51-488c-52f5-b77f-255bbdd5ac7c",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 18",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "aḫk",
+        "prefix": "al\nṯryl . w rgm\nṯṯb . l ",
+        "start": {
+          "line": "KTU 2.14 18",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\nl adnk"
+      },
+      "words": [
+        {
+          "signSpan": "aḫk",
+          "surface": "aḫk",
+          "tokenId": 214446
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [],
+          "gloss": "to",
+          "id": "99a36b53-0cba-5ec3-8832-78054b6bfd5b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "ff1de6f2-a1d0-50e7-aaa7-33cd5ed19a79",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 19",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "l ",
+        "prefix": "ryl . w rgm\nṯṯb . l aḫk\n",
+        "start": {
+          "line": "KTU 2.14 19",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "adnk"
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 214447
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "adn(I)/+k",
+          "comments": [],
+          "gloss": "lord",
+          "id": "513024cc-5396-5d6c-ad64-f51a488f1db8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00665"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. cstr. gen. + 2 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "aa95d9e4-c647-5f13-a023-9c2072f8d6f3",
+      "target": {
+        "end": {
+          "line": "KTU 2.14 19",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "adnk",
+        "prefix": "l . w rgm\nṯṯb . l aḫk\nl ",
+        "start": {
+          "line": "KTU 2.14 19",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "adnk",
+          "surface": "adnk",
+          "tokenId": 214448
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "43cece92a454f37d49163d12fd49eac9dfbd12c6bdd2bf281a1c90f8cb26d073",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 2.14"
+}
